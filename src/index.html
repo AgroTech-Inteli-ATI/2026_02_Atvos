@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Atvos — Dashboard de Viabilidade MRO</title>
+  <meta name="description" content="Dashboard executivo de viabilidade e apoio à decisão para o Centro de Distribuição de materiais MRO da Atvos." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/styles.css?v=2" />
+</head>
+<body>
+  <div class="app-layout">
+    <!-- Barra lateral fixa no azul petróleo institucional da Atvos (#3F5B70) -->
+    <aside class="sidebar" aria-label="Navegação do painel">
+      <div class="sidebar-prism" aria-hidden="true"></div>
+      <div class="sidebar-top">
+        <div class="sidebar-logo-box">
+          <img src="./assets/atvos-logo.svg" alt="Atvos" class="sidebar-logo" />
+        </div>
+        <div class="sidebar-subtitle">Viabilidade · Materiais MRO</div>
+      </div>
+
+      <nav class="sidebar-nav" id="main-tabs">
+        <button type="button" class="nav-item is-active" data-tab="overview">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+          <span>Visão Geral</span>
+        </button>
+
+        <button type="button" class="nav-item" data-tab="returns">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg>
+          <span>Investimento e Payback</span>
+        </button>
+
+        <button type="button" class="nav-item" data-tab="scenarios">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/><line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/><line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/><line x1="2" y1="14" x2="6" y2="14"/><line x1="10" y1="8" x2="14" y2="8"/><line x1="18" y1="16" x2="22" y2="16"/></svg>
+          <span>Cenários e Simulador</span>
+        </button>
+
+        <button type="button" class="nav-item" data-tab="geography">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <span>Mapa e Regiões</span>
+        </button>
+
+        <button type="button" class="nav-item" data-tab="sources">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+          <span>Dados e Fontes</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-bottom">
+        <a href="./assets/Planilha_Viabilidade_CD_MRO_Atvos.xlsx" download class="btn-pill btn-pill--orange" style="width:100%;justify-content:center;">
+          <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M8 2.5V10.5M8 10.5L4.75 7.25M8 10.5L11.25 7.25M3 13H13" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          Baixar Planilha (.xlsx)
+        </a>
+
+        <button type="button" class="btn-pill btn-pill--ghost-dark" id="btn-print" style="width:100%;justify-content:center;">
+          Exportar PDF
+        </button>
+
+        <div class="sidebar-partner">
+          <img src="./assets/agrotech-logo.png" alt="AgroTech Inteli" />
+          <span>AgroTech Inteli · Nov/2026</span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Área principal de dados -->
+    <div class="main-area">
+      <!-- Barra superior limpa de contexto e cenário -->
+      <header class="content-topbar">
+        <div>
+          <h1 class="view-title" id="view-title">Visão Geral</h1>
+          <p class="view-subtitle" id="view-subtitle"></p>
+        </div>
+
+        <div class="topbar-right">
+          <span class="topbar-label">Cenário:</span>
+          <div class="pill-switch" id="scenario-switcher" role="group" aria-label="Selecionar cenário">
+            <button type="button" class="pill-btn" data-scenario="desfavoravel">Conservador</button>
+            <button type="button" class="pill-btn is-active" data-scenario="esperado">Esperado</button>
+            <button type="button" class="pill-btn" data-scenario="favoravel">Otimista</button>
+          </div>
+        </div>
+      </header>
+
+      <!-- Conteúdo dinâmico da visualização ativa -->
+      <main class="content-body" id="tab-content" aria-live="polite"></main>
+
+      <footer class="content-footer">
+        <span>Atvos · Viabilidade CD MRO (8 unidades)</span>
+        <span>Premissas preliminares editáveis</span>
+      </footer>
+    </div>
+  </div>
+
+  <script defer src="./js/data.js?v=2"></script>
+  <script defer src="./js/engine.js?v=2"></script>
+  <script defer src="./js/charts.js?v=2"></script>
+  <script defer src="./js/map.js?v=2"></script>
+  <script defer src="./js/app.js?v=2"></script>
+</body>
+</html>
