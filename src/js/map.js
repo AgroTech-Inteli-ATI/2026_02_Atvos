@@ -9,8 +9,8 @@
   const TOPOLOGIES = [
     {
       id: 'POLO_NORTE',
-      label: 'Polo Norte + SP',
-      desc: '4 unidades BRM (mesmo CNPJ) + consolidação em Ribeirão Preto',
+      label: 'Núcleo no Polo Norte',
+      desc: 'Otimização nas oito usinas e núcleo de rolamentos na UMV para quatro usinas BRM',
     },
     {
       id: 'CENTRALIZADO',
@@ -103,8 +103,6 @@
     const routes = [];
     if (mode === 'POLO_NORTE') {
       ['UAE', 'UAT', 'UCR'].forEach((id) => routes.push({ from: 'UMV', to: id, color: '#FF8100', width: 2.6, dash: '' }));
-      routes.push({ from: 'SUP_SP', to: 'HUB_RIBEIRAO', color: '#047857', width: 3.2, dash: '' });
-      ['UMV', 'URC', 'USL', 'UCP'].forEach((id) => routes.push({ from: 'HUB_RIBEIRAO', to: id, color: '#10B981', width: 1.9, dash: '6 4' }));
     } else if (mode === 'CENTRALIZADO') {
       routes.push({ from: 'SUP_SP', to: 'HUB_CHAPADAO', color: '#3F5B70', width: 2.3, dash: '5 4' });
       routes.push({ from: 'SUP_MG', to: 'HUB_CHAPADAO', color: '#3F5B70', width: 2.1, dash: '5 4' });
@@ -193,14 +191,14 @@
         </div>
         <div class="mini-metrics">
           <div class="mini-box"><span>Consumo/ano</span><strong class="tabular">R$ ${selPlant.consumption4M.toFixed(2).replace('.', ',')} mi</strong></div>
-          <div class="mini-box"><span>Estoque atual</span><strong class="tabular">R$ ${selPlant.inventory4M.toFixed(2).replace('.', ',')} mi</strong></div>
-          <div class="mini-box"><span>Dist. Mineiros</span><strong class="tabular">${selPlant.distFromMineiros} km</strong></div>
+          <div class="mini-box"><span>Estoque por unidade</span><strong class="tabular">A conciliar</strong></div>
+          <div class="mini-box"><span>Rota do núcleo UMV</span><strong class="tabular">${selPlant.distFromMineiros == null ? 'Fora do núcleo' : selPlant.distFromMineiros + ' km'}</strong></div>
           <div class="mini-box"><span>Risco alto</span><strong class="tabular" style="font-size:0.86rem;white-space:nowrap">${selPlant.highRiskAtual}&nbsp;→&nbsp;<span style="color:#FF8100">${selPlant.highRiskPoloNorte}</span></strong></div>
         </div>
         <div class="map-status-tag ${selPlant.isBrm ? 'map-status-tag--brm' : 'map-status-tag--own'}">
           ${selPlant.isBrm
-            ? 'Mesmo CNPJ · compartilha estoque sem imposto'
-            : 'CNPJ próprio · estoque local + carga SP'}
+            ? 'Grupo BRM informado na reunião. Tratamento fiscal a validar.'
+            : 'CNPJ próprio informado. Modelo mantém estoque local.'}
         </div>
       `
       : selHub

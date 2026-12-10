@@ -1,6 +1,8 @@
 docs/node_modules/
 docs/build/
 docs/.docusaurus/
+docs/static/painel/
+outputs/
 .work-viabilidade/
 
 # Exportações CSV locais e planilha local de trabalho

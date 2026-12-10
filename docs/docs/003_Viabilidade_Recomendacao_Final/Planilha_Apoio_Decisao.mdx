@@ -1,0 +1,49 @@
+---
+sidebar_position: 4
+sidebar_label: 3. Planilha e painel de viabilidade
+slug: /sprint-3/planilha-apoio-decisao
+---
+
+import useBaseUrl from '@docusaurus/useBaseUrl';
+
+# Planilha de viabilidade e apoio à decisão
+
+**Responsáveis: Ana Silvestre e Laís. Atualização: 09/12/2026.**
+
+<p><a href={useBaseUrl('/painel/assets/Planilha_Viabilidade_CD_MRO_Atvos.xlsx')}>Baixar a planilha editável (.xlsx)</a> | <a href={useBaseUrl('/painel/')}>Abrir o painel interativo</a></p>
+
+A planilha consolida as alternativas A0, A0+, A1, A2, A3 e A4 da [análise de cenários](./Cenarios_Recomendacao.md). Investimentos, custos e benefícios são hipóteses da equipe, ainda sujeitas a cotações e validação. Não representam custos contratados ou ganhos realizados.
+
+## Uso e atualização
+
+1. Na aba `2_Viabilidade_Payback`, escolha o cenário na célula **B3**.
+2. Na aba `1_Premissas_Fontes`, atualize as entradas por alternativa e cenário nas **linhas 41 a 76**. Registre a fonte, a data e a condição na coluna I. Os valores monetários estão em **R$ mil**.
+3. Atualize as taxas de perdas em **C39:E39** e de oportunidade em **G39:I39**. As taxas são hipóteses, não indicadores validados pela Atvos.
+4. Preencha tributos e giro nas linhas **16 e 23** das colunas de cada alternativa apenas com dados compatíveis com o escopo. Zero no arquivo inicial significa exclusão por hipótese, não confirmação de neutralidade ou ausência de necessidade de caixa.
+5. Confira a comparação, os gráficos e a aba `6_Fluxo_Mensal`. O arquivo abre no cenário esperado. Ao mudar um custo, verifique a alteração no caixa recorrente e no fluxo acumulado.
+
+O painel é uma cópia dos dados do estudo. Alterar o Excel não modifica automaticamente o site. Para atualizar ambos, replique as premissas em `src/js/data.js`, execute os testes e gere novamente o site conforme `src/README.md`.
+
+## Critérios de leitura
+
+- **Saldo econômico:** inclui o custo de oportunidade do estoque liberado. O custo anual equivalente (CAE) incorpora o investimento na comparação anual.
+- **Caixa operacional:** inclui compras, frete, custos e perdas evitadas. Exclui o custo de oportunidade e o capital liberado uma única vez.
+- **Payback operacional:** primeiro mês de caixa acumulado não negativo, dentro de 60 meses. Usa perdas evitadas crescentes conforme o estoque é liberado linearmente nos 12 primeiros meses. O descontado usa taxa anual equivalente mensal.
+- **Com capital liberado:** adiciona a liberação uma vez durante a transição. Um primeiro cruzamento positivo pode voltar a ficar negativo; leia o saldo no final do horizonte.
+- **Incremental frente à A0+:** compara o fluxo total de cada alternativa com o da otimização sem CD. Evita atribuir ao CD o benefício que já seria obtido pela otimização.
+
+## Escopos e limitações
+
+O financeiro mantém o recorte de **seis grupos** das Tabelas 2.2 a 2.4. O risco de falta usa **quatro grupos**, 4.262 combinações, com 569 de risco alto na situação atual. Não aplicar a redução financeira de seis grupos sobre o estoque de quatro grupos para calcular giro ou cobertura.
+
+Os valores foram transcritos das tabelas publicadas, já arredondadas. Por isso, alguns resultados diferem da análise detalhada. Na A4, por exemplo, capital de R$ 3,80 milhões, perdas de 4%, equipe de R$ 44 mil e frete de R$ 100 mil produzem **R$ 8 mil/ano de caixa**, enquanto a análise detalhada publica aproximadamente R$ 12 mil. A planilha preserva as parcelas e exibe o resultado calculado, sem ajustar valores para forçar a conciliação.
+
+O ranking de regiões fica suspenso até confirmar custos comparáveis, parecer fiscal e SLA. As distâncias do mapa são referências do estudo. Disponibilidade real, pedidos em aberto, criticidade VED, fretes contratados e giro de transição continuam pendentes.
+
+## Fontes utilizadas
+
+- [Cenários e recomendação final, Tabelas 2.2 a 2.4 e 2.7](./Cenarios_Recomendacao.md): premissas financeiras e exposição fiscal.
+- [Economia, capital liberado e payback, Tabelas 1.1 a 1.4](./Analise_Final_Viabilidade.md): separação de caixa e oportunidade e cronograma indicativo.
+- [Comparação final, Tabelas 1.16 a 1.18](./Comparacao_Final_Atendimento.md): consumo, risco e distâncias por unidade.
+
+As análises derivam das bases internas da Atvos recebidas em 09 e 11/11/2026. A classificação oficial dos códigos e as hipóteses operacionais ainda precisam de confirmação.

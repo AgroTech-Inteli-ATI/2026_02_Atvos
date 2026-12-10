@@ -87,7 +87,7 @@
 
     const bubblesSvg = orderedItems
       .map((r) => {
-        const dropPct = ((712 - r.highRiskTotal) / 712) * 100;
+        const dropPct = ((569 - r.highRiskTotal) / 569) * 100;
         const cx = xOf(dropPct);
         const cy = yOf(r.balanceAfterTaxK);
         const radius = 15 + (Math.min(6500, r.capitalReleasedK) / 6000) * 10;
@@ -478,7 +478,7 @@
     ].filter((r) => Math.abs(r.val) > 0.5);
 
     const costs = [
-      { label: 'Equipe adicional', val: -alternative.teamCostK, kind: 'neg' },
+      { label: 'Equipe, espaço e sistemas', val: -alternative.teamCostK, kind: 'neg' },
       { label: 'Estrutura e sistemas', val: -alternative.occupancyCostK, kind: 'neg' },
       { label: 'Frete de saída', val: -alternative.outboundFreightK, kind: 'neg' },
       { label: 'Impostos (CNPJs)', val: -alternative.taxImpactK, kind: 'neg' },
@@ -576,7 +576,7 @@
    * 5. Cenários Agrupados (Conservador · Esperado · Otimista)
    */
   function renderScenarioGroupedChart(scenariosMap) {
-    const ids = ['POLO_NORTE', 'OTIMIZADA', 'HIBRIDO', 'CENTRALIZADO'];
+    const ids = ['POLO_NORTE', 'OTIMIZADA', 'HIBRIDO', 'COMPLETO', 'CENTRALIZADO'];
     const rows = ids.map((id) => {
       const d = scenariosMap.desfavoravel.find((x) => x.id === id);
       const e = scenariosMap.esperado.find((x) => x.id === id);
@@ -651,9 +651,9 @@
 
     return `
       <div class="legend-row">
-        <span class="legend-item"><span class="legend-swatch" style="background:#DC2626"></span>Conservador</span>
+        <span class="legend-item"><span class="legend-swatch" style="background:#DC2626"></span>Desfavorável</span>
         <span class="legend-item"><span class="legend-swatch" style="background:#FF8100"></span>Esperado</span>
-        <span class="legend-item"><span class="legend-swatch" style="background:#047857"></span>Otimista</span>
+        <span class="legend-item"><span class="legend-swatch" style="background:#047857"></span>Favorável</span>
       </div>
       <svg viewBox="0 0 ${W} ${H}" class="chart-svg" role="img" aria-label="Economia anual por cenário Conservador, Esperado e Otimista">
         ${gridSvg}
@@ -664,9 +664,9 @@
           <thead>
             <tr>
               <th>Alternativa</th>
-              <th class="num">Conservador</th>
+              <th class="num">Desfavorável</th>
               <th class="num">Esperado</th>
-              <th class="num">Otimista</th>
+              <th class="num">Favorável</th>
             </tr>
           </thead>
           <tbody>${tableRows}</tbody>
@@ -767,7 +767,7 @@
     return `
       <div class="legend-row">
         <span class="legend-item"><span class="legend-swatch" style="background:#CBD5E1"></span>Operação Atual</span>
-        <span class="legend-item"><span class="legend-swatch" style="background:#FF8100"></span>CD Polo Norte + SP</span>
+        <span class="legend-item"><span class="legend-swatch" style="background:#FF8100"></span>Núcleo no Polo Norte</span>
         <span class="legend-item"><span class="legend-swatch" style="background:#3F5B70"></span>CD Centralizado</span>
       </div>
       <div class="mro-grid">${cards}</div>

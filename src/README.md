@@ -1,38 +1,44 @@
-# Painel de Viabilidade — Centro de Distribuição de Materiais MRO (Atvos)
+# Planilha e painel de viabilidade MRO
 
-Site independente desenvolvido no guia de estilos da **Atvos** para apoio à decisão e visualização interativa da planilha de viabilidade de materiais MRO.
+Trabalho inicial de Ana Silvestre, integrado à `main` no PR #7 (05/12/2026). Consolidação de 09/12/2026: alternativas e dados das análises finais da equipe, com correção do cálculo de retorno.
 
-## Como abrir e visualizar
+## Abrir e gerar o site
 
-Não é necessária nenhuma instalação de pacotes ou etapa de build:
+Abra `src/index.html` no navegador. A planilha editável está em `src/assets/Planilha_Viabilidade_CD_MRO_Atvos.xlsx` e no botão de download.
 
-1. **Abertura direta:** dê um clique duplo em `src/index.html` para abrir direto no navegador (Chrome, Edge, Firefox ou Safari).
-2. **Servidor local (opcional):**
-   ```bash
-   python -m http.server 8080 --directory src
-   ```
-   E acesse `http://localhost:8080`.
-
-## Estrutura dos arquivos
-
-```text
-src/
-├── index.html                                 # Página principal do site
-├── assets/
-│   ├── atvos-logo.svg                         # Logotipo institucional Atvos
-│   ├── agrotech-logo.png                      # Logotipo AgroTech Inteli
-│   └── Planilha_Viabilidade_CD_MRO_Atvos.xlsx # Planilha editável (.xlsx) com 6 abas e 234 fórmulas
-├── css/
-│   └── styles.css                             # Estilos na identidade visual oficial da Atvos (atvos.com)
-└── js/
-    ├── data.js                                # Arquivo único de dados e premissas (editar aqui)
-    ├── engine.js                              # Cálculos financeiros, payback e sensibilidade
-    ├── charts.js                              # Gráficos SVG interativos
-    ├── map.js                                 # Mapa geográfico das 8 unidades da Atvos
-    └── app.js                                 # Controlador das 5 visões do painel, cenários e simulador
+```sh
+cd docs
+npm ci
+npm run build
 ```
 
-## Como atualizar com os dados finais
+O `prebuild` copia `src` para `docs/static/painel`. O painel integra o artefato do Docusaurus em `/2026_02_Atvos/painel/`. A página “Planilha e painel de viabilidade” da Sprint 3 contém os links. O diretório copiado é gerado e não deve ser editado.
 
-1. **Na planilha Excel:** abra `src/assets/Planilha_Viabilidade_CD_MRO_Atvos.xlsx` na aba `1_Premissas_Fontes` e substitua apenas as células de texto azul pelos valores confirmados (cotações, frete contratado, validação fiscal e taxa de desconto). Todas as fórmulas e gráficos atualizam automaticamente.
-2. **No site:** abra `src/js/data.js` e atualize os valores numéricos em `ALTERNATIVES_BASE`, `REGIONS_DATA` e `STUDY_SOURCES`. Basta salvar e recarregar `src/index.html` no navegador.
+## Atualizar dados
+
+- No Excel, selecione o cenário em `2_Viabilidade_Payback!B3`. Atualize as entradas em `1_Premissas_Fontes`, linhas 41–76, e a fonte/data na coluna I. Valores monetários em R$ mil. Taxas de perdas: C39:E39. Taxas de oportunidade: G39:I39.
+- Tributos e giro estão excluídos por hipótese, com zero explícito nas linhas 16 e 23 das colunas das alternativas. Substitua pelos valores validados, registrando a evidência. Não interpretar como neutralidade fiscal aprovada.
+- No painel, atualize `ALTERNATIVES_BASE[*].scenarios` em `src/js/data.js`: capital, compras, alívio de frete, equipe/espaço, distribuição e investimento já com contingência. `taxImpactK` representa a exposição anual do teste fiscal, multiplicada pelo controle do simulador. `workingCapitalK` é o desembolso adicional na partida.
+- Excel e painel são cópias independentes. Atualizar um não importa dados no outro. Confira os dois após cada revisão.
+
+## Fontes e escopos
+
+As parcelas financeiras vêm da Tabela 2.4 de `Cenarios_Recomendacao.md`. O financeiro usa seis grupos (estoque R$ 23,96 mi e consumo R$ 72,35 mi/ano). Risco e consumo por unidade usam quatro grupos de `Comparacao_Final_Atendimento.md`, Tabelas 1.16–1.18: 569 combinações com risco alto hoje; 499 na otimização; 290 no centralizado; 398 no híbrido e completo; 477 no núcleo Norte.
+
+Custos, investimento, perdas e redução de estoque continuam sendo estimativas. Não há cotações finais nem aprovação fiscal. O ranking de regiões está suspenso. Custos e notas históricos no Excel estão identificados como não validados. O mapa usa coordenadas aproximadas e rotas de referência do piloto.
+
+As tabelas publicadas já têm arredondamento. Na A4, R$ 3,80 mi × 4% − R$ 44 mil de equipe − R$ 100 mil de frete = R$ 8 mil/ano, frente a cerca de R$ 12 mil no texto detalhado. O modelo mantém as parcelas, sem ajustar o resultado para coincidir artificialmente.
+
+## Cálculos e verificação
+
+O saldo econômico inclui oportunidade; o caixa operacional a exclui. O capital liberado não entra na economia anual. O fluxo assume liberação linear em 12 meses, perdas evitadas proporcionais ao estoque já liberado e custos/compras desde o mês 1. Payback é o primeiro cruzamento do acumulado em 60 meses. O Excel apresenta o mês inteiro; o painel conserva a fração e arredonda a apresentação para cima. A curva anual descontada é amostrada do fluxo mensal. Não há valor residual ou recuperação de giro no fim do horizonte.
+
+No Excel, `6_Fluxo_Mensal` mostra caixa operacional, descontado, com capital e incremental frente à A0+. Um primeiro mês positivo com capital pode ser seguido de déficit. Confira a curva e o saldo final. O horizonte é fixo em cinco anos em todos os cenários para comparação uniforme; o relatório original também apresenta uma leitura favorável de dez anos.
+
+```sh
+node --test tests/viabilidade.test.cjs
+cd docs
+npm run build
+```
+
+Os testes conferem caixa e payback contra cálculo independente, propagação de frete/taxa, cenários e fechamento dos riscos. A decisão final depende de cotações, frete contratado, cronograma, giro, VED e validação fiscal.

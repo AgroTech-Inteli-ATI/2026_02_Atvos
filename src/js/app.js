@@ -55,6 +55,7 @@
   function makeParams(scenId) {
     const m = D.SCENARIO_PRESETS[scenId].multipliers;
     return {
+      scenarioId: scenId,
       stockMultiplier: m.stockReduction,
       purchasingMultiplier: m.purchasingGain,
       freightMultiplier: m.freightCost,
@@ -79,7 +80,7 @@
     const regions = E.evaluateRegions(state.regionWeights);
     const topReg = regions.find((r) => r.rank === 1);
 
-    const riskDrop = Math.round(((712 - bestAlt.highRiskTotal) / 712) * 100);
+    const riskDrop = Math.round(((569 - bestAlt.highRiskTotal) / 569) * 100);
     const stockFreedPct = Math.round((bestAlt.capitalReleasedK / D.MODEL_METADATA.baseInventoryK) * 100);
     const pbPosPct =
       bestAlt.simplePaybackYears != null
@@ -97,7 +98,7 @@
     const insightPillsHtml =
       bestAlt.id === 'POLO_NORTE'
         ? `
-          <span class="insight-pill">Polo: <strong>${topReg ? topReg.name : 'Mineiros / GO'}</strong></span>
+          <span class="insight-pill">Referência do piloto: <strong>UMV / Mineiros</strong></span>
           <span class="insight-pill tabular">vs Otimizada: <strong class="pos-text">${E.fmtBRLK(deltaVsOtim, { showSign: true })}/ano</strong></span>
           <span class="insight-pill tabular">vs Centralizado: <strong class="pos-text">${E.fmtBRLK(deltaVsCent, { showSign: true })}/ano</strong></span>
         `
@@ -132,7 +133,7 @@
                     <span>${E.fmtBRLK(r.capitalReleasedK)}</span>
                   </div>`}
             </td>
-            <td class="num" style="font-weight:700">${r.paybackLabel}</td>
+            <td class="num" style="font-weight:700">${state.paybackMode === 'discounted' && state.activeTab === 'returns' ? (r.discountedPaybackYears == null ? 'Sem retorno no horizonte' : Math.ceil(r.discountedPaybackYears*12)+' meses') : r.paybackLabel}</td>
             <td class="num">${r.highRiskTotal}</td>
             <td>${badgeHtml(r.verdict, bTone)}</td>
           </tr>
@@ -141,11 +142,12 @@
       .join('');
 
     return `
+      <section class="card"><p><strong>Estimativa indicativa, dezembro/2026.</strong> Financeiro: seis grupos. Risco: quatro grupos, 4.262 combinações. O saldo econômico inclui custo de oportunidade; o payback usa apenas caixa operacional, sem capital liberado. Tributos e giro não validados estão excluídos do caso-base.</p></section>
       <!-- 4 KPIs principais -->
       <section class="kpi-grid" aria-label="Principais indicadores">
         <div class="kpi-card">
           <div>
-            <div class="kpi-label">Melhor economia anual</div>
+            <div class="kpi-label">Saldo econômico antes do CAE</div>
             <div class="kpi-value tabular" style="color:${bestAlt.balanceAfterTaxK >= 0 ? 'var(--atvos-green)' : 'var(--atvos-red)'}">${E.fmtBRLK(bestAlt.balanceAfterTaxK, { showSign: true })}</div>
           </div>
           <div>
@@ -188,11 +190,11 @@
           <div class="kpi-head">
             <div>
               <div class="kpi-label">Risco de falta</div>
-              <div class="kpi-value tabular">−${712 - bestAlt.highRiskTotal} itens</div>
+              <div class="kpi-value tabular">−${569 - bestAlt.highRiskTotal} itens</div>
             </div>
             ${C.renderRingGauge(riskDrop, '#FF681A', `−${riskDrop}%`)}
           </div>
-          <div class="kpi-note">712 → ${bestAlt.highRiskTotal} críticos · espera ${String(bestAlt.waitDays).replace('.', ',')} d</div>
+          <div class="kpi-note">569 → ${bestAlt.highRiskTotal} com risco alto · prazo de referência ${String(bestAlt.waitDays).replace('.', ',')} d</div>
         </div>
       </section>
 
@@ -276,12 +278,13 @@
       .join('');
 
     return `
+      <section class="card"><p>Payback operacional indicativo: exclui o capital liberado e seu custo de oportunidade. Liberação do estoque linear em 12 meses. Custos e ganhos em compras desde o mês 1. Valores publicados arredondados podem divergir dos resultados detalhados da equipe.</p><div class="table-wrap"><table class="clean-table"><thead><tr><th>Alternativa</th><th>Caixa recorrente / ano</th><th>Saldo econômico com CAE / ano</th><th>Capital único</th></tr></thead><tbody>${nonBase.map(r=>`<tr><td>${r.shortName}</td><td>${E.fmtBRLK(r.cashRecurringK,{showSign:true})}</td><td>${E.fmtBRLK(r.balanceWithCaeK,{showSign:true})}</td><td>${E.fmtBRLK(r.capitalReleasedK)}</td></tr>`).join('')}</tbody></table></div></section>
       <!-- Curva de Payback -->
       <section class="card">
         <div class="card-header">
           <div>
             <h2 class="card-title">Curva de retorno <span>(${state.params.horizonYears} anos)</span></h2>
-            <p class="card-desc">Ano 0 = investimento · 1º ano a 60% · TMA ${E.fmtPct(state.params.waccRate)} a.a.</p>
+            <p class="card-desc">Ano 0 = investimento · perdas evitadas crescem durante os 12 meses iniciais · TMA ${E.fmtPct(state.params.waccRate)} a.a.</p>
           </div>
           <div class="mini-switch" id="payback-mode-switch">
             <button type="button" class="mini-switch-btn ${state.paybackMode === 'simple' ? 'is-active' : ''}" data-pb-mode="simple">Fluxo simples</button>
@@ -342,7 +345,7 @@
   }
 
   function renderSimLiveStrip(results) {
-    const order = ['POLO_NORTE', 'OTIMIZADA', 'HIBRIDO', 'CENTRALIZADO'];
+    const order = ['POLO_NORTE', 'OTIMIZADA', 'HIBRIDO', 'COMPLETO', 'CENTRALIZADO'];
     return order
       .map((id) => {
         const r = results.find((x) => x.id === id);
@@ -406,7 +409,7 @@
               <span class="slider-val tabular" id="val-tax">${Math.round(state.params.taxMultiplier * 100)}%</span>
             </div>
             <input type="range" class="slider-input" data-param="taxMultiplier" min="0" max="3.0" step="0.1" value="${state.params.taxMultiplier}" />
-            <div class="slider-hint">0% = neutro · Polo Norte isento</div>
+            <div class="slider-hint">0% = excluído. 100% = estresse de empilhamento da Tabela 2.7, sem parecer fiscal.</div>
           </div>
 
           <div class="slider-row">
@@ -494,7 +497,7 @@
             <span class="legend-item"><span class="legend-swatch" style="background:#FF681A"></span>Atendimento (${w.service}%)</span>
             <span class="legend-item"><span class="legend-swatch" style="background:#C4D600"></span>Acesso (${w.access}%)</span>
           </div>
-          <div class="region-list">${regionCards}</div>
+          <p>Ranking suspenso: custos, notas, parecer fiscal e SLA não foram validados. A UMV é a referência do piloto, sem seleção definitiva de região.</p><div class="region-list">${regionCards}</div>
         </section>
 
         <section class="card">
@@ -514,7 +517,7 @@
       <tr>
         <td><strong>${s.topic}</strong></td>
         <td class="tabular">${s.value}</td>
-        <td><span class="badge ${s.status === 'confirmado' ? 'badge-green' : 'badge-amber'}">${s.status === 'confirmado' ? 'Confirmado' : 'Preliminar'}</span></td>
+        <td><span class="badge ${s.status === 'documentado' ? 'badge-green' : 'badge-amber'}">${s.status === 'confirmado' ? 'Documentado no estudo' : 'A validar'}</span></td>
         <td class="muted-text">${s.source}</td>
         <td>${s.nextStep}</td>
       </tr>
@@ -531,7 +534,7 @@
           <div class="step-box">
             <div class="step-num">1</div>
             <h3>Edite a planilha</h3>
-            <p>Altere as células azuis na aba <em>1_Premissas_Fontes</em>. As 234 fórmulas recalculam sozinhas.</p>
+            <p>Altere as células azuis na aba <em>1_Premissas_Fontes</em>. Os cálculos e gráficos são vinculados às entradas.</p>
           </div>
           <div class="step-box">
             <div class="step-num">2</div>

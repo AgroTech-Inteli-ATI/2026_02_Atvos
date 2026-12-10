@@ -14,6 +14,8 @@
   }
 
   function evaluateAlternative(alt, params) {
+    alt = Object.assign({}, alt, alt.scenarios && alt.scenarios[params.scenarioId || 'esperado']);
+    if (alt.investmentK != null) alt.capexTransitionK = alt.investmentK / (1 + D.FINANCIAL_DEFAULTS.contingencyRate);
     const horizon = params.horizonYears || D.FINANCIAL_DEFAULTS.horizonYears;
     const wacc = params.waccRate != null ? params.waccRate : D.FINANCIAL_DEFAULTS.waccRate;
     const year1Ramp = params.year1Ramp != null ? params.year1Ramp : D.FINANCIAL_DEFAULTS.year1Ramp;
@@ -78,9 +80,26 @@
     const caeK = implantationTotalK * capitalRecoveryFactor(wacc, horizon);
     const balanceWithCaeK = balanceAfterTaxK - caeK;
 
+    const lossRate = params.lossRate != null ? params.lossRate : ({favoravel:0.05,desfavoravel:0.03}[params.scenarioId] || 0.04);
+    const lossSavingsK = capitalReleasedK * lossRate;
+    const cashRecurringK = lossSavingsK + purchasingGainK + inboundFreightReliefK - totalOpexK - taxImpactK;
+    // Liberação linear em 12 meses. Custo de oportunidade fica fora do caixa.
+    const fixedCashK = cashRecurringK - lossSavingsK;
+    const monthlyFlowsK = [-totalInitialOutlayK];
+    for (let m=1;m<=horizon*12;m++) monthlyFlowsK.push((fixedCashK + lossSavingsK * Math.min(m/12,1))/12);
+    const monthlyDiscount = Math.pow(1+wacc,1/12)-1;
+    function crossing(discounted) {
+      let acc=monthlyFlowsK[0];
+      for(let m=1;m<monthlyFlowsK.length;m++){
+        const f=monthlyFlowsK[m]/Math.pow(1+monthlyDiscount,discounted?m:0);
+        const before=acc; acc+=f;
+        if(acc>=0 && before<0) return ((m-1)+(-before)/f)/12;
+      }
+      return null;
+    }
     const annualFlowsK = [-totalInitialOutlayK];
     for (let y = 1; y <= horizon; y += 1) {
-      annualFlowsK.push(balanceAfterTaxK * (y === 1 ? year1Ramp : 1));
+      annualFlowsK.push(monthlyFlowsK.slice((y-1)*12+1,y*12+1).reduce((a,b)=>a+b,0));
     }
 
     const cumulativeFlowsK = [];
@@ -90,49 +109,19 @@
     for (let y = 0; y <= horizon; y += 1) {
       runCum += annualFlowsK[y];
       cumulativeFlowsK.push(runCum);
-      runDisc += annualFlowsK[y] / Math.pow(1 + wacc, y);
+      runDisc += y === 0 ? annualFlowsK[0] : monthlyFlowsK.slice((y-1)*12+1,y*12+1).reduce((sum,f,i)=>sum+f/Math.pow(1+wacc,((y-1)*12+i+1)/12),0);
       discountedCumulativeK.push(runDisc);
     }
 
-    let simplePaybackYears = null;
-    let discountedPaybackYears = null;
-    let paybackLabel = 'Não se paga';
-
-    if (totalInitialOutlayK <= 0) {
-      paybackLabel = 'Sem desembolso';
-    } else if (balanceAfterTaxK > 0) {
-      let found = false;
-      for (let y = 1; y <= horizon; y += 1) {
-        if (cumulativeFlowsK[y] >= 0 && cumulativeFlowsK[y - 1] < 0) {
-          simplePaybackYears = (y - 1) + (-cumulativeFlowsK[y - 1]) / annualFlowsK[y];
-          found = true;
-          break;
-        }
-      }
-      if (!found) {
-        simplePaybackYears = horizon + (-cumulativeFlowsK[horizon]) / balanceAfterTaxK;
-      }
-
-      for (let y = 1; y <= horizon; y += 1) {
-        if (discountedCumulativeK[y] >= 0 && discountedCumulativeK[y - 1] < 0) {
-          const pvY = annualFlowsK[y] / Math.pow(1 + wacc, y);
-          discountedPaybackYears = (y - 1) + (-discountedCumulativeK[y - 1]) / pvY;
-          break;
-        }
-      }
-
-      const months = Math.round(simplePaybackYears * 12);
-      if (months < 24) {
-        paybackLabel = `${months} ${months === 1 ? 'mês' : 'meses'}`;
-      } else if (simplePaybackYears <= horizon) {
-        paybackLabel = `${simplePaybackYears.toFixed(1).replace('.', ',')} anos`;
-      } else {
-        paybackLabel = `> ${horizon} anos`;
-      }
-    }
+    const simplePaybackYears = cashRecurringK > 0 ? crossing(false) : null;
+    const discountedPaybackYears = cashRecurringK > 0 ? crossing(true) : null;
+    const paybackLabel = totalInitialOutlayK<=0 ? 'Sem desembolso' : cashRecurringK<=0 ? 'Sem retorno operacional' : simplePaybackYears==null ? '> '+horizon+' anos' : Math.ceil(simplePaybackYears*12)+' meses';
 
     return Object.assign({}, alt, {
       capitalReleasedK,
+      lossSavingsK,
+      cashRecurringK,
+      monthlyFlowsK,
       stockEconomyK,
       purchasingGainK,
       inboundFreightReliefK,
@@ -154,7 +143,7 @@
       balanceWithCaeK,
       cumulativeFlowsK,
       discountedCumulativeK,
-      npvK: runDisc,
+      npvK: monthlyFlowsK.reduce((sum,f,m)=>sum+f/Math.pow(1+wacc,m/12),0),
       simplePaybackYears,
       discountedPaybackYears,
       paybackLabel,
@@ -164,20 +153,20 @@
   function evaluateAllAlternatives(params) {
     const results = D.ALTERNATIVES_BASE.map((alt) => evaluateAlternative(alt, params));
     const otim = results.find((r) => r.id === 'OTIMIZADA');
-    const otimBal = otim ? otim.balanceAfterTaxK : 0;
+    const otimBal = otim ? otim.balanceWithCaeK : 0;
 
     return results.map((r) => {
       let verdict = 'Referência';
       let verdictTone = 'neutral';
       if (!r.isBaseline) {
         if (r.id === 'OTIMIZADA') {
-          verdict = r.balanceWithCaeK > 0 ? 'Viável' : 'Atenção';
+          verdict = r.balanceWithCaeK > 0 ? 'Saldo econômico positivo' : 'Atenção';
           verdictTone = r.balanceWithCaeK > 0 ? 'green' : 'amber';
-        } else if (r.balanceWithCaeK > 0 && r.balanceAfterTaxK >= otimBal) {
-          verdict = 'Recomendada';
+        } else if (r.balanceWithCaeK > 0 && r.balanceWithCaeK >= otimBal) {
+          verdict = 'Melhor saldo estimado';
           verdictTone = 'green';
-        } else if (r.balanceAfterTaxK > 0) {
-          verdict = 'Retorno limitado';
+        } else if (r.balanceWithCaeK > 0) {
+          verdict = 'Abaixo da otimização';
           verdictTone = 'amber';
         } else {
           verdict = 'Inviável';
@@ -193,6 +182,7 @@
     Object.values(D.SCENARIO_PRESETS).forEach((preset) => {
       out[preset.id] = evaluateAllAlternatives(
         Object.assign({}, baseParams, {
+          scenarioId: preset.id,
           stockMultiplier: preset.multipliers.stockReduction,
           purchasingMultiplier: preset.multipliers.purchasingGain,
           freightMultiplier: preset.multipliers.freightCost,
@@ -239,7 +229,6 @@
         label: targetId === 'POLO_NORTE' ? 'Risco tributário' : 'Impostos (CNPJs)',
         low: Object.assign({}, currentParams, { taxMultiplier: Math.max(2.2, currentParams.taxMultiplier * 2.2) }),
         high: Object.assign({}, currentParams, { taxMultiplier: 0 }),
-        customLowDelta: targetId === 'POLO_NORTE' ? -250 : null,
       },
     ];
 
