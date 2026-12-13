@@ -2,8 +2,8 @@
 (function(root){'use strict';root.AtvosApp=root.AtvosApp||{};root.AtvosApp.data={
   "MODEL_METADATA": {
     "referenceDate": "Dezembro de 2026",
-    "baseInventoryK": 23960,
-    "baseConsumptionK": 72350,
+    "baseInventoryK": 19790,
+    "baseConsumptionK": 58370,
     "operationalInventoryK": 19790,
     "operationalConsumptionK": 58370
   },
@@ -11,7 +11,7 @@
     "desfavoravel": {
       "id": "desfavoravel",
       "label": "Desfavorável",
-      "description": "Hipóteses da equipe, Tabela 2.4 da análise final. Custos e benefícios sujeitos a validação.",
+      "description": "Hipóteses da equipe, Tabela 2.4 da análise de cenários, quatro grupos. Custos e benefícios sujeitos a validação.",
       "multipliers": {
         "stockReduction": 1,
         "purchasingGain": 1,
@@ -24,7 +24,7 @@
     "esperado": {
       "id": "esperado",
       "label": "Esperado",
-      "description": "Hipóteses da equipe, Tabela 2.4 da análise final. Custos e benefícios sujeitos a validação.",
+      "description": "Hipóteses da equipe, Tabela 2.4 da análise de cenários, quatro grupos. Custos e benefícios sujeitos a validação.",
       "multipliers": {
         "stockReduction": 1,
         "purchasingGain": 1,
@@ -37,7 +37,7 @@
     "favoravel": {
       "id": "favoravel",
       "label": "Favorável",
-      "description": "Hipóteses da equipe, Tabela 2.4 da análise final. Custos e benefícios sujeitos a validação.",
+      "description": "Hipóteses da equipe, Tabela 2.4 da análise de cenários, quatro grupos. Custos e benefícios sujeitos a validação.",
       "multipliers": {
         "stockReduction": 1,
         "purchasingGain": 1,
@@ -92,7 +92,7 @@
       "tagline": "Sem CD · rebalanceamento local",
       "color": "#047857",
       "isBaseline": false,
-      "capitalReleasedK": 3450,
+      "capitalReleasedK": 3024,
       "purchasingGainK": 0,
       "inboundFreightReliefK": 0,
       "teamCostK": 0,
@@ -114,7 +114,7 @@
       "waitDays": 5,
       "scenarios": {
         "esperado": {
-          "capitalReleasedK": 3450,
+          "capitalReleasedK": 3024,
           "purchasingGainK": 0,
           "inboundFreightReliefK": 0,
           "teamCostK": 0,
@@ -123,7 +123,7 @@
           "investmentK": 57.5
         },
         "favoravel": {
-          "capitalReleasedK": 4190,
+          "capitalReleasedK": 3672,
           "purchasingGainK": 0,
           "inboundFreightReliefK": 0,
           "teamCostK": 0,
@@ -132,7 +132,7 @@
           "investmentK": 57.5
         },
         "desfavoravel": {
-          "capitalReleasedK": 2470,
+          "capitalReleasedK": 2160,
           "purchasingGainK": 0,
           "inboundFreightReliefK": 0,
           "teamCostK": 0,
@@ -151,10 +151,10 @@
       "tagline": "Rolamentos na UMV; otimização nas oito usinas",
       "color": "#FF8100",
       "isBaseline": false,
-      "capitalReleasedK": 3800,
+      "capitalReleasedK": 3191.8,
       "purchasingGainK": 0,
       "inboundFreightReliefK": 0,
-      "teamCostK": 44,
+      "teamCostK": 43.6,
       "occupancyCostK": 0,
       "outboundFreightK": 100,
       "taxImpactK": 0,
@@ -173,30 +173,30 @@
       "waitDays": 5,
       "scenarios": {
         "esperado": {
-          "capitalReleasedK": 3800,
+          "capitalReleasedK": 3191.8,
           "purchasingGainK": 0,
           "inboundFreightReliefK": 0,
-          "teamCostK": 44,
+          "teamCostK": 43.6,
           "occupancyCostK": 0,
           "outboundFreightK": 100,
           "investmentK": 204.7
         },
         "favoravel": {
-          "capitalReleasedK": 4740,
+          "capitalReleasedK": 3957,
           "purchasingGainK": 0,
           "inboundFreightReliefK": 0,
-          "teamCostK": 41,
+          "teamCostK": 41.1,
           "occupancyCostK": 0,
           "outboundFreightK": 60,
           "investmentK": 204.7
         },
         "desfavoravel": {
-          "capitalReleasedK": 2620,
+          "capitalReleasedK": 2214,
           "purchasingGainK": 0,
           "inboundFreightReliefK": 0,
-          "teamCostK": 47,
+          "teamCostK": 46.2,
           "occupancyCostK": 0,
-          "outboundFreightK": 300,
+          "outboundFreightK": 312.7,
           "investmentK": 204.7
         }
       },
@@ -210,13 +210,13 @@
       "tagline": "Esporádicos no CD · contínuos locais",
       "color": "#3F5B70",
       "isBaseline": false,
-      "capitalReleasedK": 4320,
-      "purchasingGainK": 620,
-      "inboundFreightReliefK": 60,
+      "capitalReleasedK": 3638.4,
+      "purchasingGainK": 473.5,
+      "inboundFreightReliefK": 31.6,
       "teamCostK": 460,
       "occupancyCostK": 0,
       "outboundFreightK": 720,
-      "taxImpactK": 1460,
+      "taxImpactK": 837.25,
       "capexSpaceK": 0,
       "capexEquipmentK": 0,
       "capexSystemsK": 0,
@@ -232,26 +232,26 @@
       "waitDays": 5,
       "scenarios": {
         "esperado": {
-          "capitalReleasedK": 4320,
-          "purchasingGainK": 620,
-          "inboundFreightReliefK": 60,
+          "capitalReleasedK": 3638.4,
+          "purchasingGainK": 473.5,
+          "inboundFreightReliefK": 31.6,
           "teamCostK": 460,
           "occupancyCostK": 0,
           "outboundFreightK": 720,
           "investmentK": 506
         },
         "favoravel": {
-          "capitalReleasedK": 5560,
-          "purchasingGainK": 1440,
-          "inboundFreightReliefK": 120,
+          "capitalReleasedK": 4699.4,
+          "purchasingGainK": 1125.9,
+          "inboundFreightReliefK": 63.2,
           "teamCostK": 310,
           "occupancyCostK": 0,
           "outboundFreightK": 170,
           "investmentK": 398
         },
         "desfavoravel": {
-          "capitalReleasedK": 2840,
-          "purchasingGainK": 150,
+          "capitalReleasedK": 2370,
+          "purchasingGainK": 105.1,
           "inboundFreightReliefK": 0,
           "teamCostK": 660,
           "occupancyCostK": 0,
@@ -269,13 +269,13 @@
       "tagline": "CD único para todas as 8 unidades",
       "color": "#DC2626",
       "isBaseline": false,
-      "capitalReleasedK": 5430,
-      "purchasingGainK": 780,
-      "inboundFreightReliefK": 360,
+      "capitalReleasedK": 4641.6,
+      "purchasingGainK": 591.8,
+      "inboundFreightReliefK": 291.9,
       "teamCostK": 940,
       "occupancyCostK": 0,
       "outboundFreightK": 1930,
-      "taxImpactK": 8760,
+      "taxImpactK": 7522.5,
       "capexSpaceK": 0,
       "capexEquipmentK": 0,
       "capexSystemsK": 0,
@@ -291,30 +291,30 @@
       "waitDays": 5,
       "scenarios": {
         "esperado": {
-          "capitalReleasedK": 5430,
-          "purchasingGainK": 780,
-          "inboundFreightReliefK": 360,
+          "capitalReleasedK": 4641.6,
+          "purchasingGainK": 591.8,
+          "inboundFreightReliefK": 291.9,
           "teamCostK": 940,
           "occupancyCostK": 0,
           "outboundFreightK": 1930,
           "investmentK": 1150
         },
         "favoravel": {
-          "capitalReleasedK": 6650,
-          "purchasingGainK": 1600,
-          "inboundFreightReliefK": 720,
+          "capitalReleasedK": 5692.2,
+          "purchasingGainK": 1251.1,
+          "inboundFreightReliefK": 583.7,
           "teamCostK": 650,
           "occupancyCostK": 0,
           "outboundFreightK": 510,
           "investmentK": 920
         },
         "desfavoravel": {
-          "capitalReleasedK": 3880,
-          "purchasingGainK": 210,
+          "capitalReleasedK": 3310.5,
+          "purchasingGainK": 150.2,
           "inboundFreightReliefK": 0,
           "teamCostK": 1310,
           "occupancyCostK": 0,
-          "outboundFreightK": 3830,
+          "outboundFreightK": 3826,
           "investmentK": 1380
         }
       },
@@ -328,13 +328,13 @@
       "tagline": "Otimização + CD para oito unidades",
       "color": "#7C3AED",
       "isBaseline": false,
-      "capitalReleasedK": 4320,
-      "purchasingGainK": 620,
-      "inboundFreightReliefK": 60,
+      "capitalReleasedK": 3638.4,
+      "purchasingGainK": 473.5,
+      "inboundFreightReliefK": 31.6,
       "teamCostK": 460,
       "occupancyCostK": 0,
-      "outboundFreightK": 770,
-      "taxImpactK": 1460,
+      "outboundFreightK": 775,
+      "taxImpactK": 837.25,
       "capexSpaceK": 0,
       "capexEquipmentK": 0,
       "capexSystemsK": 0,
@@ -350,30 +350,30 @@
       "waitDays": 5,
       "scenarios": {
         "esperado": {
-          "capitalReleasedK": 4320,
-          "purchasingGainK": 620,
-          "inboundFreightReliefK": 60,
+          "capitalReleasedK": 3638.4,
+          "purchasingGainK": 473.5,
+          "inboundFreightReliefK": 31.6,
           "teamCostK": 460,
           "occupancyCostK": 0,
-          "outboundFreightK": 770,
+          "outboundFreightK": 775,
           "investmentK": 563.5
         },
         "favoravel": {
-          "capitalReleasedK": 5560,
-          "purchasingGainK": 1440,
-          "inboundFreightReliefK": 120,
+          "capitalReleasedK": 4699.4,
+          "purchasingGainK": 1125.9,
+          "inboundFreightReliefK": 63.2,
           "teamCostK": 310,
           "occupancyCostK": 0,
-          "outboundFreightK": 200,
+          "outboundFreightK": 203,
           "investmentK": 455.5
         },
         "desfavoravel": {
-          "capitalReleasedK": 2840,
-          "purchasingGainK": 150,
+          "capitalReleasedK": 2370,
+          "purchasingGainK": 105.1,
           "inboundFreightReliefK": 0,
           "teamCostK": 660,
           "occupancyCostK": 0,
-          "outboundFreightK": 1990,
+          "outboundFreightK": 1992.5,
           "investmentK": 708.5
         }
       },
@@ -564,10 +564,10 @@
   ],
   "STUDY_SOURCES": [
     {
-      "topic": "Base financeira (seis grupos)",
-      "value": "Estoque R$ 23,96 mi; consumo R$ 72,35 mi/ano",
+      "topic": "Base financeira (quatro grupos)",
+      "value": "Estoque R$ 19,79 mi; consumo R$ 58,37 mi/ano",
       "status": "documentado",
-      "source": "Cenários, Tabelas 2.2–2.4; bases Atvos de 09 e 11/11/2026",
+      "source": "Comparação final, Tabela 1.12; Cenários, Tabelas 2.2–2.4; bases Atvos de 09 e 11/11/2026",
       "nextStep": "Confirmar lista oficial de códigos e recorte"
     },
     {

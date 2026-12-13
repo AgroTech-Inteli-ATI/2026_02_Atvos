@@ -142,7 +142,7 @@
       .join('');
 
     return `
-      <section class="card"><p><strong>Estimativa indicativa, dezembro/2026.</strong> Financeiro: seis grupos. Risco: quatro grupos, 4.262 combinações. O saldo econômico inclui custo de oportunidade; o payback usa apenas caixa operacional, sem capital liberado. Tributos e giro não validados estão excluídos do caso-base.</p></section>
+      <section class="card"><p><strong>Estimativa indicativa, dezembro/2026.</strong> Financeiro e risco: quatro grupos (pneus, filtros, lubrificantes e rolamentos); risco em 4.262 combinações. O saldo econômico inclui custo de oportunidade; o payback usa apenas caixa operacional, sem capital liberado. Tributos e giro não validados estão excluídos do caso-base.</p></section>
       <!-- 4 KPIs principais -->
       <section class="kpi-grid" aria-label="Principais indicadores">
         <div class="kpi-card">
@@ -166,7 +166,7 @@
             </div>
             ${C.renderRingGauge(stockFreedPct, '#3F5B70', `${stockFreedPct}%`)}
           </div>
-          <div class="kpi-note">De R$ 23,96 mi · efeito único</div>
+          <div class="kpi-note">De R$ 19,79 mi · efeito único</div>
         </div>
 
         <div class="kpi-card">

@@ -46,9 +46,9 @@ As alternativas são as mesmas da [Tabela 2.1](./Cenarios_Recomendacao.md#211-al
 | A0 | Situação atual | Oito almoxarifados e o piloto do Polo Norte | Em cada usina; UMV abastece UAE, UCR e UAT |
 | A0+ | Atual otimizada (sem CD) | Mesma rede, com transferência do estoque parado, revisão dos máximos e venda ou baixa dos itens sem uso | Em cada usina |
 | A1 | CD centralizado | CD de cerca de 1.500 m² e 10 pessoas | No CD, com reserva mínima nas usinas |
-| A2 | Modelo híbrido | CD de cerca de 700 m² e 5 pessoas para as oito usinas | Rolamentos no CD; pneus, filtros e lubrificantes nas usinas |
+| A2 | Modelo híbrido | CD de cerca de 700 m² e 5 pessoas para as oito usinas | Rolamentos e parte dos itens de baixo giro dos outros grupos no CD; o restante de pneus, filtros e lubrificantes nas usinas |
 | A3 | Otimizado + híbrido completo | A0+ em toda a rede e o CD do A2 | Como no A2, com a rede já otimizada |
-| A4 | Otimizado + núcleo híbrido no Polo Norte | A0+ em toda a rede; rolamentos das usinas BRM concentrados no almoxarifado da UMV, com uma pessoa a mais | Como na A0+, exceto rolamentos das usinas BRM, que ficam na UMV |
+| A4 | Otimizado + núcleo híbrido no Polo Norte | A0+ em toda a rede; formalização do piloto do Polo Norte, com rolamentos e parte dos itens de baixo giro das usinas BRM concentrados no almoxarifado da UMV e uma pessoa a mais | Como na A0+, exceto rolamentos e parte dos itens de baixo giro das usinas BRM, que ficam na UMV |
 
 O saldo é sempre medido frente à situação atual (A0 = 0). A comparação que decide, porém, é **frente à situação otimizada (A0+)**: os ganhos que a Atvos consegue sem CD não são atribuídos a nenhuma estrutura nova.
 
@@ -94,7 +94,7 @@ O saldo é sempre medido frente à situação atual (A0 = 0). A comparação que
 
 - **Só a otimização e o núcleo no Polo Norte ficam positivos no esperado.** As duas têm custo anual baixo (R$ 0,12 mi e R$ 0,20 mi) porque não criam CD nem frota. A otimização é positiva nos três cenários; o núcleo, em dois, com −R$ 0,09 mi no desfavorável.
 - **O frete é o custo que separa as alternativas.** No CD centralizado, a distribuição sozinha (R$ 1,93 mi) passa de toda a economia de estoque e de compras somadas (R$ 1,40 mi). No híbrido, consome 63% dos benefícios.
-- **Com quatro grupos, o híbrido perde o pouco que ganhava.** Sem transmissão e mangueiras, o CD do híbrido guarda só rolamentos (R$ 5,33 mi de estoque e R$ 6,32 mi de consumo por ano), mas carrega a mesma equipe, área e frota. Por isso o saldo cai de +R$ 0,11 mi (seis grupos) para −R$ 0,18 mi.
+- **Com quatro grupos, o híbrido perde o pouco que ganhava.** Sem transmissão e mangueiras, o CD do híbrido guarda basicamente rolamentos (R$ 5,33 mi de estoque e R$ 6,32 mi de consumo por ano), mas carrega a mesma equipe, área e frota. Por isso o saldo cai de +R$ 0,11 mi (seis grupos) para −R$ 0,18 mi.
 - **Juntar a otimização com o híbrido só vale com a camada pequena.** O híbrido completo (A3) fica R$ 0,67 mi abaixo da otimização porque paga um CD e uma frota para oito usinas. O núcleo no Polo Norte (A4) fica quase empatado com ela (−R$ 0,06 mi), por usar o almoxarifado e a rota que já existem.
 
 ### 1.3.4. Capital liberado e efeitos fora do saldo
@@ -118,13 +118,13 @@ O capital liberado entra uma única vez no caixa e já está representado no sal
 
 A última linha resume o dilema da decisão. Todas as estruturas novas melhoram o atendimento e todas custam mais do que a otimização. A pergunta passa a ser **quanto vale, para a Atvos, evitar uma combinação de risco alto de falta**. O núcleo no Polo Norte empata com a otimização se evitar cerca de R$ 57 mil por ano em paradas e compras emergenciais, o que uma ou duas paradas de colhedora ou de moenda tendem a superar. O híbrido precisaria evitar R$ 0,60 mi por ano e o CD centralizado, R$ 1,92 mi. A Atvos ainda não informou esse histórico.
 
-### 1.3.5. Diferenças em relação às outras seções da Sprint 3
+### 1.3.5. Diferenças em relação às estimativas anteriores, em seis grupos
 
-A [seção 2](./Cenarios_Recomendacao.md) e a página de [economia, capital liberado e payback](./Analise_Final_Viabilidade.md) foram calculadas no recorte de seis grupos e estimaram a A4 por proporção (40% do que o híbrido acrescenta). Esta página usa os quatro grupos e calcula a A4 item a item, juntando estoque e demanda só das usinas BRM. A Tabela 1.14 mostra o efeito das duas mudanças no cenário esperado.
+As estimativas da Sprint 2 e a primeira versão da Sprint 3 foram calculadas no recorte de seis grupos e estimaram a A4 por proporção (40% do que o híbrido acrescenta). Esta página usa os quatro grupos e calcula a A4 juntando estoque e demanda só das usinas BRM. A [seção 2](./Cenarios_Recomendacao.md) e a página de [economia, capital liberado e payback](./Analise_Final_Viabilidade.md) já foram atualizadas para este recorte, de modo que toda a Sprint 3 usa os mesmos valores. A Tabela 1.14 registra o efeito da mudança no cenário esperado.
 
-**Tabela 1.14 – Seção 2 (seis grupos) e esta página (quatro grupos), cenário esperado**
+**Tabela 1.14 – Estimativa anterior (seis grupos) e esta página (quatro grupos), cenário esperado**
 
-| Alternativa | Saldo anual: seção 2 | Saldo anual: esta página | Diferença frente à A0+: seção 2 / esta página | Capital liberado: seção 2 / esta página | Risco alto: seção 2 / esta página |
+| Alternativa | Saldo anual: estimativa anterior | Saldo anual: esta página | Diferença frente à A0+: anterior / esta página | Capital liberado: anterior / esta página | Risco alto: anterior / esta página |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | A0+ | +0,49 | +0,41 | – | 3,45 / 3,02 | 637 / 499 |
 | A1 | −1,11 | −1,50 | −1,60 / −1,92 | 5,43 / 4,64 | 366 / 290 |
@@ -132,18 +132,16 @@ A [seção 2](./Cenarios_Recomendacao.md) e a página de [economia, capital libe
 | A3 | +0,04 | −0,26 | −0,44 / −0,67 | 4,32 / 3,64 | 486 / 398 |
 | A4 | +0,46 | +0,36 | −0,03 / −0,06 | 3,80 / 3,19 | ≈ 569 / 477 |
 
-*Valores em R$ mi e em combinações com risco alto. No recorte de quatro grupos, a seção 2 já indicava +R$ 0,43 mi (A0+), −R$ 1,17 mi (A1) e −R$ 0,03 mi (A2) sem investimento (nota da Tabela 2.4); esta página reproduz esses valores (+0,43, −1,17 e −0,04) e acrescenta o investimento.*
+*Valores em R$ mi e em combinações com risco alto. Os números de risco dos dois recortes não são comparáveis entre si, porque partem de bases diferentes (712 combinações com risco alto hoje em seis grupos e 569 em quatro). Sem investimento, esta página reproduz os valores já indicados para quatro grupos na comparação dos modelos (+0,43, −1,17 e −0,04).*
 
 **O que muda e o que não muda.**
 
-- **A ordem das alternativas e o veredito da seção 2 se mantêm:** a otimização é a melhor em dinheiro, a A4 a acompanha de perto, e o CD centralizado e o híbrido completo não se pagam.
-- **O híbrido passa a ser negativo no esperado** (−R$ 0,18 mi) e positivo só no favorável. Na seção 2 ele era positivo em dois de três cenários.
+- **A ordem das alternativas e o veredito se mantêm:** a otimização é a melhor em dinheiro, a A4 a acompanha de perto, e o CD centralizado e o híbrido completo não se pagam.
+- **O híbrido passa a ser negativo no esperado** (−R$ 0,18 mi) e positivo só no favorável. Na estimativa anterior, ele era positivo em dois de três cenários.
 - **A camada do Polo Norte é menor do que a estimativa por proporção.** Com quatro usinas, a variação de consumo de uma compensa menos a das outras: juntar só os rolamentos das usinas BRM reduz o estoque de segurança em cerca de R$ 0,09 mi, um quarto dos R$ 0,35 mi das oito usinas, e não 40%. A A4 libera R$ 0,17 mi a mais que a otimização (e não R$ 0,35 mi) e tira 22 combinações do risco alto (e não cerca de 68).
-- **A participação do consumo entre CNPJs** é de 61% no A1 e 62% no A2 nos quatro grupos; a Tabela 2.7 usa 57%.
+- **A participação do consumo entre CNPJs** é de 61% no A1 e 62% no A2 nos quatro grupos, contra 57% na estimativa anterior.
 - **Porte, investimento e frete do A1 e do A2 seguem as hipóteses da Sprint 2, feitas para seis grupos.** Com quatro grupos, o CD centralizado gere 17% menos estoque e o híbrido 30% menos. Mesmo reduzindo equipe, área, investimento e viagens do híbrido nessa proporção (de 3 para 2 viagens por semana), o saldo chegaria a cerca de +R$ 0,24 mi, ainda abaixo da otimização.
-- **O payback incremental da A4 deixa de acontecer.** Com quatro grupos, o capital adicional da A4 (R$ 0,17 mi) mal cobre o investimento adicional (R$ 147 mil) e não paga a pessoa a mais na UMV. Aplicando o método da seção 1.2, a A4 termina os 5 anos cerca de R$ 0,17 mi abaixo da otimização, em vez de +R$ 0,07 mi.
-
-Recomendamos atualizar para os quatro grupos as Tabelas 2.3 a 2.8 e 2.12 da seção 2 e as Tabelas 1.2, 1.3 e 1.5 a 1.9 da página de economia e payback, com os valores da planilha de apoio, para que toda a Sprint 3 use o mesmo recorte.
+- **O payback incremental da A4 deixa de acontecer.** Com quatro grupos, o capital adicional da A4 (R$ 0,17 mi) não chega a pagar o investimento adicional (R$ 147 mil) e a pessoa a mais na UMV. Pelo método da seção 1.2, a A4 termina os 5 anos cerca de R$ 0,17 mi abaixo da otimização.
 
 ### 1.3.6. Síntese da comparação
 
@@ -174,7 +172,7 @@ Simulamos cada alternativa com o estoque de hoje, nas **4.262 combinações de u
 - **Risco de falta** = probabilidade × impacto. A probabilidade é 3 quando o estoque não cobre a demanda até a próxima entrega, 2 quando está abaixo do ponto de pedido e 1 nos demais casos. O impacto vem da frequência de uso (3 para uso em 7 ou mais meses por ano, 2 para 4 a 6 meses, 1 para até 3 meses). Risco alto a partir de 6 pontos.
 - **A0+:** o estoque parado em uma unidade (sem consumo em 12 meses) vai para as unidades com falta do mesmo material, começando pelas de maior risco.
 - **A1:** cada material vira um estoque único das oito usinas, comparado com a demanda somada durante o prazo do fornecedor mais o tempo de entrega do CD (2, 5 e 8 dias nos cenários).
-- **A2 e A3:** o mesmo cálculo, só para rolamentos; os demais grupos ficam como na A0+. Por isso, A2 e A3 têm o mesmo risco.
+- **A2 e A3:** o mesmo cálculo, só para rolamentos; os demais grupos ficam como na A0+. Por isso, A2 e A3 têm o mesmo risco. O capital dessas alternativas considera também parte dos itens de baixo giro dos outros grupos; incluí-los na simulação tende a reduzir um pouco mais o risco, e por isso os resultados de risco do A2, do A3 e da A4 são conservadores.
 - **A4:** o mesmo cálculo, só para rolamentos e só entre UMV, UAE, UCR e UAT; o resto fica como na A0+.
 
 O ponto de partida bate com a [Tabela 7 da comparação dos modelos](../002_Avaliacao_Inicial_Viabilidade/Comparacao_Modelos.md): 569 combinações com risco alto hoje, 499 na otimizada, 290 no CD centralizado (289 publicadas) e 398 no híbrido. O cálculo mostra onde o risco muda, não faltas confirmadas: a base não tem pedidos em aberto nem a criticidade operacional (VED) dos itens.
@@ -262,7 +260,7 @@ Como a Atvos ainda não informou a criticidade operacional (VED), usamos os conj
 
 - **Itens de uso contínuo:** só o CD centralizado os tira da usina. Em todas as outras alternativas, 87% do consumo continua na prateleira, que é o que a Atvos pediu para itens de altíssimo giro após o estudo de Mineiros.
 - **Itens de maior valor e uso frequente:** o CD centralizado é o que mais reduz o risco (de 143 para 98 combinações nos itens A), seguido do híbrido (116). O núcleo no Polo Norte e a otimização mudam pouco (132 e 134), porque os itens A são sobretudo óleos, pneus e filtros, que ficam nas usinas.
-- **Críticos de baixo giro: o achado mais importante desta verificação.** A comparação dos modelos tratava esses itens como o centro do ponto central do híbrido, mas 13 dos 29 são pneus de alto valor (de R$ 5 mil a R$ 22 mil por unidade), e 7 das 9 combinações sem peça local são pneus. Como o híbrido e o núcleo só levam rolamentos ao ponto central, eles deixam esses pneus de fora. **Incluir os pneus de alto valor e baixo giro na lista do ponto central** (ou numa regra de transferência entre usinas) custa pouco, porque são poucas peças, e fecha essa lacuna.
+- **Críticos de baixo giro: o achado mais importante desta verificação.** A comparação dos modelos tratava esses itens como o centro do ponto central do híbrido, mas 13 dos 29 são pneus de alto valor (de R$ 5 mil a R$ 22 mil por unidade), e 7 das 9 combinações sem peça local são pneus. Como a lista do híbrido e do núcleo foi pensada a partir dos rolamentos, esses pneus não estão garantidos nela. **Incluir os pneus de alto valor e baixo giro na lista do ponto central** (ou numa regra de transferência entre usinas) custa pouco, porque são poucas peças, e fecha essa lacuna.
 - **Falta estrutural:** nenhuma alternativa resolve, porque não dá para redistribuir o que a rede não tem. Esses materiais pedem revisão de estoque mínimo e contratos de reposição, com prioridade para os 47 lubrificantes.
 - **Itens vitais de uso raro:** o impacto usado no risco vem da frequência de uso, e por isso um rolamento de moenda que sai uma vez por ano nunca aparece como risco alto. Enquanto a classificação VED não for feita com a Manutenção, vale a regra prática das sprints anteriores: **o item que para equipamento crítico e não tem substituto mantém uma unidade de reserva na usina**, mesmo que o restante do estoque vá para o ponto central.
 
@@ -275,7 +273,7 @@ Como a Atvos ainda não informou a criticidade operacional (VED), usamos os conj
 | **A0 Situação atual** | 569 combinações com risco alto; espera de cerca de 25 dias quando falta | Itens contínuos na prateleira; críticos de baixo giro esperam o fornecedor | Não: estoque alto e falta ao mesmo tempo |
 | **A0+ Atual otimizada** | Todas melhoram pouco (−12%) | Pouca mudança; transfere parte dos críticos parados | Parcialmente: libera capital, mas mexe pouco na falta |
 | **A1 CD centralizado** | Todas melhoram muito (−49%), mas dependem do CD para quase todo o consumo; USL, UEL e UCP a mais de 8 horas | Melhor resultado em itens A, uso frequente e críticos; tira da usina os itens de uso contínuo | Em números sim, na rotina não: troca a falta por dependência de um único ponto distante |
-| **A2 Híbrido e A3 Otimizado + híbrido completo** | Todas melhoram (−30%), sobretudo as de CNPJ próprio | Resolve rolamentos; deixa de fora os pneus críticos | Sim em rolamentos, mas a melhora maior depende de venda entre CNPJs |
+| **A2 Híbrido e A3 Otimizado + híbrido completo** | Todas melhoram (−30%), sobretudo as de CNPJ próprio | Resolve rolamentos; não garante os pneus críticos | Sim em rolamentos, mas a melhora maior depende de venda entre CNPJs |
 | **A4 Otimizado + núcleo no Polo Norte** | Só as usinas BRM melhoram (−9% nelas, −16% na rede frente à A0); as de CNPJ próprio ficam como na A0+ | Melhora rolamentos no Polo Norte; não alcança pneus críticos nem as outras quatro usinas | Sim no Polo Norte, sem risco fiscal; precisa de solução própria para as usinas de CNPJ próprio |
 
 **Conclusão da verificação.** Nenhuma alternativa atende bem as oito unidades e todos os materiais essenciais ao mesmo tempo. A que mais reduz a falta (A1) é a que mais muda a rotina das usinas e a mais cara. A que melhor equilibra custo e atendimento sem risco fiscal (A4) só alcança metade da rede. Para as quatro usinas de CNPJ próprio, o atendimento precisa vir de soluções que não troquem a propriedade do material: **estoque do fornecedor na usina** (filtros), **contrato de reposição** (lubrificantes), **estoque central do fornecedor** para rolamentos e pneus de alto valor e **transferências** apenas quando a regra fiscal permitir. Essas condições devem entrar na recomendação da [seção 2.3](./Cenarios_Recomendacao.md).

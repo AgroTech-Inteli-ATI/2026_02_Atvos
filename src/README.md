@@ -23,11 +23,11 @@ O `prebuild` copia `src` para `docs/static/painel`. O painel integra o artefato 
 
 ## Fontes e escopos
 
-As parcelas financeiras vêm da Tabela 2.4 de `Cenarios_Recomendacao.md`. O financeiro usa seis grupos (estoque R$ 23,96 mi e consumo R$ 72,35 mi/ano). Risco e consumo por unidade usam quatro grupos de `Comparacao_Final_Atendimento.md`, Tabelas 1.16–1.18: 569 combinações com risco alto hoje; 499 na otimização; 290 no centralizado; 398 no híbrido e completo; 477 no núcleo Norte.
+As parcelas financeiras vêm da Tabela 2.4 de `Cenarios_Recomendacao.md`. O financeiro usa quatro grupos (estoque R$ 19,79 mi e consumo R$ 58,37 mi/ano), como a Tabela 1.12 de `Comparacao_Final_Atendimento.md`. Risco e consumo por unidade vêm das Tabelas 1.16–1.18 da mesma página: 569 combinações com risco alto hoje; 499 na otimização; 290 no centralizado; 398 no híbrido e completo; 477 no núcleo Norte.
 
 Custos, investimento, perdas e redução de estoque continuam sendo estimativas. Não há cotações finais nem aprovação fiscal. O ranking de regiões está suspenso. Custos e notas históricos no Excel estão identificados como não validados. O mapa usa coordenadas aproximadas e rotas de referência do piloto.
 
-As tabelas publicadas já têm arredondamento. Na A4, R$ 3,80 mi × 4% − R$ 44 mil de equipe − R$ 100 mil de frete = R$ 8 mil/ano, frente a cerca de R$ 12 mil no texto detalhado. O modelo mantém as parcelas, sem ajustar o resultado para coincidir artificialmente.
+As tabelas publicadas já têm arredondamento. O modelo usa as parcelas com uma casa decimal em R$ mil, como a planilha da comparação final; por isso, alguns totais podem diferir em até R$ 0,01 mi das tabelas. Na A4, por exemplo, R$ 3,19 mi × 4% − R$ 44 mil de equipe − R$ 100 mil de frete = −R$ 16 mil/ano de caixa, o mesmo valor da página de economia e payback.
 
 ## Cálculos e verificação
 
