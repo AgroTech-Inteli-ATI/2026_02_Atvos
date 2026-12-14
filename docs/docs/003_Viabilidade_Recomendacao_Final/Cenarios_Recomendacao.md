@@ -385,7 +385,135 @@ A recomendação é de baixo investimento, mas não é livre de risco. A maior p
 
 ## 2.4. Dados, confirmações e estudos necessários antes de uma possível implantação
 
+A seção 2.2.5 mostrou quais informações faltam e o que cada uma pode mudar na decisão (Tabela 2.11). Aqui elas viram um plano de levantamento: o que a Atvos precisa coletar, o que só precisa confirmar e o que ainda precisa ser estudado, com a área responsável e a etapa do caminho proposto (Tabela 2.13) que depende de cada item.
+
+**A otimização (etapa 1) pode começar com poucas confirmações, todas internas.** Dois itens decidem o restante do caminho: o **histórico de paradas e compras emergenciais**, que decide o núcleo no Polo Norte (etapa 2), e o **parecer fiscal**, que decide se algum estoque compartilhado pode atender as usinas de CNPJ próprio (etapa 3).
+
+Separamos as pendências em três tipos:
+
+- **Dados:** informações que a Atvos não enviou, ou que ainda não existem e precisam começar a ser registradas.
+- **Confirmações:** premissas que o estudo assumiu e que a Atvos só precisa confirmar ou corrigir.
+- **Estudos:** análises novas, que dependem dos dados e das confirmações.
+
+### 2.4.1. Dados a levantar
+
+**Tabela 2.18 – Dados a levantar**
+
+| Dado | O que coletar | Período ou formato mínimo | Área da Atvos | Etapa |
+| --- | --- | --- | --- | --- |
+| **Histórico de paradas e compras emergenciais por falta de material** | Por ocorrência: data, usina, código do material, equipamento afetado, horas paradas, custo estimado da parada e valor e frete da compra de urgência | Verificar primeiro se existe registro desde 2024, pedido desde a Sprint 1. Se não existir, registrar por 12 meses a partir do início da etapa 1, cobrindo uma safra e uma entressafra | Manutenção e PCM; Compras | Etapa 2 e etapa 3 |
+| **Posição de estoque no início da otimização** | Saldo por usina, material e depósito, incluindo os depósitos OBSO e SLOW | Uma posição na data de partida e uma por mês durante a transição | Planejamento de Materiais | Etapa 1 |
+| **Valor de venda dos itens parados e cronograma de liberação** | Cotação de venda, troca ou leilão, começando pelos R$ 3,6 mi com mais de 12 meses de cobertura, e prazo provável de cada lote | Lista por material, com valor contábil e valor de venda | Compras e Controladoria | Etapa 1 |
+| **Custo atual da rede de abastecimento** | Custo anual de cada almoxarifado (equipe, área e sistemas) e do frete de entrada e entre usinas, indicando se o frete é CIF ou FOB | Um ano completo, no mesmo período de referência para todas as usinas | Controladoria e Logística | Etapa 3; é também a linha de base do custo total |
+| **Frete contratado e frequência real das entregas** | Tarifa e número de viagens por rota, inclusive a rota semanal do piloto entre as usinas BRM | Contratos vigentes e viagens dos últimos 12 meses | Logística | Etapa 2 (rota do piloto) e etapa 3 |
+| **Capital de giro da transição** | Caixa necessário durante a mudança, como compras antecipadas ou estoque em duas posições ao mesmo tempo | Estimativa mensal para o primeiro ano | Controladoria | Etapa 3 |
+
+*O período de 12 meses para o histórico de paradas é uma proposta da equipe; nenhuma parte do estudo havia fixado esse prazo. Ele coincide com o prazo suposto para liberar o estoque no cálculo do payback (seção 1.2) e cobre o pico de consumo de rolamentos em janeiro e fevereiro, nas reformas da entressafra. Com menos tempo, o histórico deixaria de fora justamente o grupo que mais pesa no núcleo. Se a Atvos já tiver o registro desde 2024, a decisão sobre a etapa 2 pode ser antecipada.*
+
+### 2.4.2. Confirmações
+
+**Tabela 2.19 – Premissas a confirmar com a Atvos**
+
+| O que confirmar | O que o estudo assumiu | Área da Atvos | Se não se confirmar | Etapa |
+| --- | --- | --- | --- | --- |
+| **Grupo de CNPJ de cada usina, em especial a URC** | UMV, UAE, UCR e UAT na BRM; URC, USL, UEL e UCP com CNPJ próprio, como informado em reunião | Fiscal | Mudam as transferências permitidas na etapa 1. Se a URC for da BRM, ela pode entrar no núcleo. | Etapa 1 |
+| **Lista oficial de códigos dos quatro grupos** | Recorte da base de 09/11, com 2.475 materiais e R$ 19,79 mi de estoque. A base de 17/11 tem um grupo de pneus mais amplo, com itens que não são pneus. | Planejamento de Materiais | Estoque, consumo e capital liberado precisam ser recalculados no recorte oficial. | Etapa 1 |
+| **Efeito do piloto do Polo Norte na base** | Que a posição de estoque de 09/11 ainda não reflete todo o ganho do piloto | Planejamento de Materiais e Almoxarifado da UMV | Parte do capital liberado da otimização e do núcleo já foi capturada e precisa sair da linha de base. | Etapa 1 |
+| **Rolamentos grandes sem giro** | Que podem ser vendidos ou transferidos como qualquer item parado | Manutenção e PCM | Os que forem reserva estratégica saem da lista de venda, e o capital liberado diminui. | Etapa 1 |
+| **Interesse dos fornecedores** | Que os fornecedores de filtros aceitam manter estoque dentro da usina e que o de lubrificantes aceita contrato com prazo garantido | Compras | O modelo por grupo (Tabela 2.14) precisa de outra solução, sobretudo para as usinas de CNPJ próprio. | Etapa 1 |
+| **Taxas usadas no saldo e no payback** | Perdas de 3% a 5% e custo de oportunidade de 12% a 15% ao ano, conforme o cenário | Controladoria | Muda o valor anual da economia de estoque de todas as alternativas. | Etapa 1 |
+| **Capacidade da UMV para ser núcleo** | Que o almoxarifado da UMV comporta o estoque do núcleo das quatro usinas BRM sem estrutura nova e com a equipe atual | Almoxarifado da UMV | O núcleo passa para Alto Taquari ou Costa Rica, com estrutura nova e custo maior. | Etapa 2 |
+| **Como a UMV atende as outras usinas** | Que abastecer as usinas BRM não prejudica o atendimento da própria UMV | Almoxarifado da UMV | O estoque do núcleo precisa ser separado do estoque próprio antes de ampliar o papel da UMV. | Etapa 2 |
+| **Grau de centralização das compras** | Que filtros e rolamentos ainda não têm contratos corporativos, o que permitiria um ganho de 2,5% nas compras | Compras | Se já forem corporativos, o ganho em compras some e nenhuma estrutura nova supera a otimização. | Etapa 3 |
+
+### 2.4.3. Estudos necessários
+
+**Tabela 2.20 – Estudos necessários**
+
+| Estudo | Pergunta que responde | Depende de | Área da Atvos | Etapa |
+| --- | --- | --- | --- | --- |
+| **Parecer fiscal formal** | Quais movimentações entre CNPJs geram imposto; se estoque do fornecedor ou em outra UF resolve; se vale a redistribuição pontual fora da BRM (cerca de R$ 0,25 mi de imposto para aproveitar cerca de R$ 1,2 mi de estoque parado); e como a CBS (2027) e o IBS (2029) mudam essas regras | Grupos de CNPJ confirmados | Fiscal | Etapa 1, para a redistribuição pontual; etapa 3 |
+| **Classificação VED dos itens** | Quais itens param equipamento crítico e não têm substituto e, por isso, precisam de reserva em cada usina. Substitui a criticidade aproximada pela frequência de uso. | Lista oficial de códigos | Manutenção e PCM | Etapa 1, antes de vender ou transferir qualquer item |
+| **Crescimento do consumo de pneus** | Se o aumento de 43% em uma safra, com o pico atípico em Santa Luzia, é tendência ou evento pontual | Histórico de consumo por usina | Planejamento de Materiais e Manutenção | Etapa 1, antes de revisar os máximos de pneus |
+| **Nova simulação do risco de falta** | Quanto risco sobra em cada alternativa quando entram os pedidos em aberto (já disponíveis na base de 17/11 para 448 combinações), a classificação VED e mais de uma posição de estoque | Classificação VED, lista oficial e posições mensais de estoque | Planejamento de Materiais | Etapa 2 |
+| **Dimensionamento e cotação do núcleo na UMV** | Quanto custa formalizar o piloto (área, estantes e sistema), dentro de cerca de R$ 100 mil, com a equipe atual da UMV e sem frota dedicada | Capacidade da UMV e frete da rota do piloto | Almoxarifado da UMV e Logística | Etapa 2 |
+| **Validação da comparação de regiões** | Custos cotados, prazo de atendimento dos itens críticos e filtro fiscal para Mineiros, Alto Taquari e Costa Rica, o que tira o ranking da planilha da condição de suspenso | Parecer fiscal, classificação VED e frete contratado | Logística e Manutenção | Etapa 2, se a UMV não comportar o núcleo; etapa 3 |
+| **Redimensionamento e cotação do CD** | Porte, equipe e investimento do CD centralizado e do híbrido no recorte de quatro grupos, com cotação de imóvel, equipamentos e sistema | Todos os itens que travam a etapa 3 | Logística e Controladoria | Etapa 3 |
+| **Consolidação de cargas em Ribeirão Preto** | Se um operador logístico em Ribeirão Preto reduz o frete de entrada de filtros e rolamentos de fornecedores paulistas | Frete atual (CIF ou FOB) e tarifa do operador | Logística | Complementar, sem etapa definida |
+
+### 2.4.4. O que precisa estar resolvido antes de cada etapa
+
+A Tabela 2.21 junta as três tabelas anteriores pela etapa do caminho proposto. Ela separa o que precisa estar pronto antes de começar do que pode ser levantado durante a etapa, para decidir a seguinte.
+
+**Tabela 2.21 – Pendências por etapa do caminho proposto**
+
+| Etapa | Precisa estar resolvido antes de começar | Levantar durante a etapa, para decidir a seguinte |
+| --- | --- | --- |
+| **1. Otimizar a rede (A0+)** | Grupos de CNPJ confirmados; lista oficial de códigos; posição de estoque na partida, descontando o efeito do piloto; classificação VED e decisão sobre os rolamentos grandes sem giro, ao menos para os itens que serão vendidos ou transferidos; explicação do crescimento dos pneus antes de revisar os máximos de pneus | Registro de paradas e compras emergenciais; valor de venda e cronograma de liberação; interesse dos fornecedores; grau de centralização das compras; parecer fiscal sobre a redistribuição pontual fora da BRM |
+| **2. Núcleo no Polo Norte (A4)** | Paradas e compras emergenciais evitáveis acima de cerca de R$ 57 mil por ano nas usinas BRM; capacidade da UMV confirmada e estoque do núcleo separado do estoque próprio; nova simulação do risco de falta; cotação do núcleo até cerca de R$ 100 mil; frete real da rota do piloto | Custo atual da rede e frete contratado; parecer fiscal completo |
+| **3. Reavaliar o CD** | Parecer fiscal que permita estrutura neutra entre CNPJs; paradas evitáveis acima de R$ 0,60 mi por ano (híbrido) a R$ 1,92 mi por ano (CD centralizado) na rede; ganho em compras que contratos corporativos não alcancem; custo atual da rede, frete contratado e capital de giro da transição; CD redimensionado para os quatro grupos e regiões validadas | — |
+
+Os itens pendentes da etapa 1 ajustam quanto a otimização entrega, mas não se ela deve ser feita: a otimização é positiva nos três cenários, mesmo com as transferências restritas às usinas BRM. As pendências das etapas 2 e 3 são as que podem mudar a recomendação, e por isso o registro de paradas e o parecer fiscal devem começar junto com a etapa 1.
+
 ## 2.5. Próximos passos e indicadores: custo total, disponibilidade de materiais essenciais, prazo de atendimento e giro de estoque
+
+A seção 2.4 listou o que precisa ser levantado. Esta seção define em que ordem agir e como acompanhar se a recomendação está entregando o resultado esperado. Os próximos passos detalham no tempo o caminho da Tabela 2.13, e os indicadores mostram quando avançar de uma etapa para a seguinte.
+
+### 2.5.1. Próximos passos
+
+**Tabela 2.22 – Próximos passos**
+
+| Quando | O que fazer | Área da Atvos |
+| --- | --- | --- |
+| **Mês 0: preparação** | Resolver as pendências que travam a etapa 1 (Tabela 2.21); medir a linha de base dos quatro indicadores (Tabela 2.23); criar o registro de paradas e compras emergenciais com os campos da Tabela 2.18; pedir o parecer fiscal | Planejamento de Materiais, Fiscal e Manutenção e PCM |
+| **Meses 1 a 12: etapa 1, otimizar a rede (A0+)** | Transferir o estoque parado entre as usinas BRM; vender, trocar ou baixar os itens parados nas demais; revisar mínimos e máximos antes da safra e antes da entressafra; negociar contratos corporativos para filtros e rolamentos; ampliar o estoque do fornecedor para filtros; fechar contrato com prazo garantido para lubrificantes; acompanhar os indicadores todo mês | Planejamento de Materiais, Compras e Logística |
+| **Mês 12: primeira decisão** | Comparar o custo das paradas e compras emergenciais registradas nas usinas BRM com cerca de R$ 57 mil por ano. Se ficar acima, seguir para a etapa 2; se ficar abaixo, manter só a otimização e repetir a avaliação depois de mais uma safra | Planejamento de Materiais e Controladoria |
+| **Depois do mês 12: etapa 2, núcleo no Polo Norte (A4)** | Se aprovado, formalizar o piloto no almoxarifado da UMV, com o estoque do núcleo separado do estoque próprio, a rota semanal do piloto e as metas da Tabela 2.23 | Almoxarifado da UMV e Logística |
+| **Com parecer fiscal favorável ou com a CBS em vigor (a partir de 2027): etapa 3** | Reabrir a comparação do CD com os dados reais de paradas, frete e custo da rede e com o CD redimensionado para os quatro grupos | Fiscal e Controladoria |
+
+*Os prazos são uma proposta da equipe. O mês 12 coincide com o período de registro das paradas definido na seção 2.4 e com o prazo suposto para liberar o estoque no cálculo do payback (seção 1.2). Se a Atvos já tiver o histórico de paradas desde 2024, a primeira decisão pode ser antecipada.*
+
+### 2.5.2. Indicadores de acompanhamento
+
+Os quatro indicadores medem as dimensões em que as alternativas se diferenciam: custo total, disponibilidade dos materiais essenciais, prazo de atendimento e giro de estoque. A linha de base é a situação atual, e as metas são os resultados estimados no cenário esperado para cada etapa.
+
+Como cada indicador é calculado:
+
+- **Custo total do abastecimento:** custo de manter o estoque (estoque × 17,5% ao ano) + custo dos almoxarifados (equipe, área e sistemas) + frete de entrada e entre usinas + compras emergenciais + custo das paradas por falta de material.
+- **Disponibilidade dos materiais essenciais:** percentual das combinações de usina e material de uso quase todo mês (10 a 12 meses por ano) sem risco alto de falta. Com a classificação VED, passa a ser o percentual de requisições de itens vitais atendidas pelo estoque da usina no momento do pedido.
+- **Prazo de atendimento:** dias entre a requisição da usina e a entrega do material, quando o item não está no estoque local.
+- **Giro de estoque:** consumo dos últimos 12 meses ÷ estoque no fim do mês.
+
+**Tabela 2.23 – Indicadores, linha de base e metas**
+
+| Indicador | Situação atual | Meta da etapa 1 (A0+) | Meta da etapa 2 (A4) | Frequência e área da Atvos |
+| --- | --- | --- | --- | --- |
+| **Custo total do abastecimento** | Conhecida só a parte do estoque: R$ 19,79 mi × 17,5% ≈ R$ 3,46 mi por ano. As demais parcelas dependem dos dados da Tabela 2.18. | Redução de R$ 0,41 mi por ano (de R$ 0,16 mi a R$ 0,66 mi entre os cenários; cerca de R$ 0,21 mi com transferências só entre as usinas BRM) | Redução de R$ 0,36 mi por ano, mais o custo das paradas evitadas | Trimestral; Controladoria |
+| **Disponibilidade dos materiais essenciais** | 60% (401 de 663 combinações) | 64% (241 combinações com risco alto) | 65% (234 combinações com risco alto) | Mensal; Planejamento de Materiais e Manutenção e PCM |
+| **Prazo de atendimento** | Cerca de 25 dias, à espera do fornecedor | De 2 a 5 dias nos itens que puderem ser transferidos de outra usina | Até 5 dias nos itens do núcleo, nas usinas BRM | Mensal; almoxarifados e Logística |
+| **Giro de estoque** | 3,3 vezes por ano (cobertura de 3,6 meses); rolamentos, 1,2 vez | 3,9 vezes por ano | 3,9 vezes por ano | Mensal; Planejamento de Materiais |
+
+*Custo total: a taxa de 17,5% ao ano é a do cenário esperado (custo de oportunidade mais perdas); as reduções são os saldos da Tabela 2.3, que já descontam o investimento. Disponibilidade: risco alto pela simulação da seção 1.4 (Tabela 1.19), que ainda não considera pedidos em aberto nem a classificação VED. Prazo: Tabela 2.8. Giro: consumo de nov/2025 a out/2026 (R$ 65,4 mi) dividido pelo estoque de hoje (R$ 19,79 mi) e pelo estoque depois da mudança (R$ 16,77 mi na A0+ e R$ 16,60 mi na A4, Tabela 1.13). Por grupo, o giro atual é de 4,3 vezes em pneus, 2,6 em filtros, 4,8 em lubrificantes e 1,2 em rolamentos (Tabela 3 da comparação dos modelos, Sprint 2). O giro usa o consumo dos últimos 12 meses, e não o da safra 25/26, para poder ser medido mês a mês.*
+
+Dois indicadores ainda não podem ser medidos com os dados de hoje. O custo total precisa do custo atual dos almoxarifados e do frete, e a disponibilidade medida por requisições precisa do registro de paradas e da classificação VED. Por isso, a linha de base completa deve ser fechada no mês 0, antes de começar a otimização. Sem ela, não há como comprovar o ganho da etapa 1 nem justificar a etapa 2.
+
+### 2.5.3. Pontos de decisão
+
+Os indicadores só são úteis se cada resultado levar a uma ação. A Tabela 2.24 mostra o que fazer quando eles se afastam do esperado.
+
+**Tabela 2.24 – O que fazer conforme o resultado dos indicadores**
+
+| Sinal | Quando verificar | Ação |
+| --- | --- | --- |
+| Custo das paradas e compras emergenciais nas usinas BRM acima de cerca de R$ 57 mil por ano | Mês 12 | Seguir para a etapa 2, com a formalização do núcleo na UMV |
+| Custo das paradas abaixo desse valor | Mês 12 | Manter só a otimização e repetir a avaliação depois de mais uma safra |
+| Capital liberado abaixo de 60% do estimado (R$ 3,02 mi no esperado) | Mês 6 e mês 12 | Rever o plano de venda dos itens parados e conferir se o piloto já havia capturado parte do ganho |
+| Giro voltando a cair, ou máximos acima de seis meses de consumo (hoje, 42% dos máximos) | Antes de cada safra e de cada entressafra | Revisar mínimos e máximos antes do período seguinte |
+| Disponibilidade dos essenciais ou prazo de atendimento piorando em alguma usina | Mensal | Verificar se a usina perdeu estoque necessário na otimização e recompor a reserva dos itens vitais |
+| Risco alto ou prazo de atendimento da própria UMV piorando depois do núcleo (hoje, 93 combinações; 74 esperadas com o núcleo) | Mensal, a partir da etapa 2 | Separar o estoque do núcleo do estoque próprio da UMV e rever a lista de itens do núcleo |
+| Parecer fiscal que permita estrutura neutra entre CNPJs, ou CBS e IBS com crédito amplo para material de uso e consumo | Quando ocorrer | Reabrir a comparação do CD (etapa 3), com os dados reais de paradas, frete e custo da rede |
+
+*O limite de 60% do capital liberado corresponde ao que a otimização libera quando as transferências ficam restritas às usinas BRM (seção 2.1.5). Abaixo dele, nem a restrição fiscal explica a diferença, e o plano de venda ou a linha de base precisam ser revistos.*
 
 ---
 
