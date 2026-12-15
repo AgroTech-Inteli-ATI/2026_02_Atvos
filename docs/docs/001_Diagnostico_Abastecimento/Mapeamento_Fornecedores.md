@@ -1,5 +1,5 @@
 ---
-sidebar_position: 2
+sidebar_position: 3
 sidebar_label: 2. Mapeamento dos fornecedores prioritários
 slug: /sprint-1/mapeamento-fornecedores
 description: "Mapeamento dos fornecedores prioritários, localização, unidades atendidas e prazos de entrega dos seis grupos de materiais MRO."

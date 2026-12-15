@@ -7,7 +7,10 @@ description: "Sprint 1 do case Atvos: diagnóstico do abastecimento e dados para
 
 # Sprint 1 — Diagnóstico do abastecimento e dados para avaliar o CD
 
-**Período:** 03/11 a 13/11/2026
+<div className="doc-meta">
+  <span><strong>Período:</strong> 03/11 a 13/11/2026</span>
+  <span><strong>Entregas:</strong> 4 documentos técnicos</span>
+</div>
 
 Analisar o consumo desde 2024 e a posição dos estoques das categorias selecionadas, por material e unidade, para estabelecer a base de comparação do estudo.
 

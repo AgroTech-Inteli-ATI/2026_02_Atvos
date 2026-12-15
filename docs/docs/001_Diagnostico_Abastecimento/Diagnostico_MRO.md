@@ -1,5 +1,5 @@
 ---
-sidebar_position: 1
+sidebar_position: 2
 sidebar_label: 1. Necessidades de materiais MRO
 slug: /sprint-1/necessidades-materiais-mro
 description: "Diagnóstico de materiais MRO na Atvos: importância operacional, grupos definidos, consumo desde 2024, riscos de falta, estoques repetidos, itens sem uso e classificação ABC."

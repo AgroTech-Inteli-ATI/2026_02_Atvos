@@ -7,9 +7,13 @@ description: "Cenários favorável, esperado e desfavorável para a situação a
 
 # 2. Análise de cenários e recomendação final
 
-**Referência:** dezembro de 2026 · **Moeda:** reais correntes de 2026, sem correção monetária · **Recorte:** quatro grupos (pneus, filtros, lubrificantes e rolamentos), 2.475 materiais e oito unidades.
+<div className="doc-meta">
+  <span><strong>Referência:</strong> dezembro de 2026</span>
+  <span><strong>Moeda:</strong> reais correntes de 2026, sem correção monetária</span>
+  <span><strong>Recorte:</strong> quatro grupos (pneus, filtros, lubrificantes e rolamentos), 2.475 materiais e oito unidades</span>
+</div>
 
-Esta seção fecha o estudo. Ela parte da comparação final das alternativas e do atendimento às unidades (seção 1), que fixou o recorte de quatro grupos e calculou, para o cenário esperado, o investimento, os custos, os benefícios e o risco de falta de cada alternativa. A partir dessa base, testamos o que acontece quando as premissas melhoram ou pioram, e usamos o resultado para responder se o CD vale a pena e o que recomendar à Atvos.
+Esta seção fecha o estudo. Ela parte da [análise final de viabilidade](./Analise_Final_Viabilidade.md) (seção 1), que fixou o recorte de quatro grupos e calculou, para o cenário esperado, o investimento, os custos, os benefícios, o payback e o risco de falta de cada alternativa. A partir dessa base, testamos o que acontece quando as premissas melhoram ou pioram, e usamos o resultado para responder se o CD vale a pena e o que recomendar à Atvos.
 
 | Seção | Conteúdo |
 | --- | --- |
@@ -42,7 +46,7 @@ O critério de comparação é o mesmo de toda a Sprint 3: **o que decide não �
 
 ### 2.1.2. Premissas e construção dos cenários
 
-O cenário esperado é o da comparação final (Tabela 1.12). Para montar os outros dois, variamos as quatro variáveis pedidas no entregável: o favorável junta os valores mais otimistas de todas elas ao mesmo tempo, e o desfavorável, os mais pessimistas. As faixas vêm dos dados levantados ao longo do estudo e de referências de mercado.
+O cenário esperado é o da comparação final (Tabela 1.3). Para montar os outros dois, variamos as quatro variáveis pedidas no entregável: o favorável junta os valores mais otimistas de todas elas ao mesmo tempo, e o desfavorável, os mais pessimistas. As faixas vêm dos dados levantados ao longo do estudo e de referências de mercado.
 
 **Tabela 2.2 – Premissas por cenário**
 
@@ -67,7 +71,7 @@ O cenário esperado é o da comparação final (Tabela 1.12). Para montar os out
 | | Itens de baixo giro de pneus, filtros e lubrificantes levados ao ponto central (A2, A3 e A4) | 35% | 20% | 0% |
 | | Economia recorrente sobre o capital liberado | 20,0% a.a. | 17,5% a.a. | 15,0% a.a. |
 
-*Porte, investimento e frete do A1 e do A2 mantêm as hipóteses dimensionadas para seis grupos, o que é conservador para os quatro grupos (seção 1.3.5). Na A4, a consolidação é calculada só entre as quatro usinas BRM: R$ 0,09 mi em rolamentos e R$ 0,60 mi nos grupos contínuos. O teto do potencial sem CD supõe que o estoque parado pode ser transferido entre quaisquer usinas; o efeito de limitar as transferências às usinas BRM é tratado na seção 2.1.5, junto com os impostos e o atendimento.*
+*Porte, investimento e frete do A1 e do A2 mantêm as hipóteses dimensionadas para seis grupos, o que é conservador para os quatro grupos (seção 1.1.5). Na A4, a consolidação é calculada só entre as quatro usinas BRM: R$ 0,09 mi em rolamentos e R$ 0,60 mi nos grupos contínuos. O teto do potencial sem CD supõe que o estoque parado pode ser transferido entre quaisquer usinas; o efeito de limitar as transferências às usinas BRM é tratado na seção 2.1.5, junto com os impostos e o atendimento.*
 
 Duas observações ajudam a ler os números. A primeira é que o capital liberado é um dinheiro que volta uma única vez, durante a transição. Ele aparece separado do saldo anual, que só carrega a economia recorrente sobre esse capital, para não contarmos o mesmo dinheiro duas vezes. A segunda é que o capital liberado é um teto: parte do estoque parado precisa ser vendida, e a venda de peças paradas costuma recuperar menos que o valor contábil.
 
@@ -103,7 +107,7 @@ Duas observações ajudam a ler os números. A primeira é que o capital liberad
 | | A3 | +0,36 | +0,11 | 0,00 | −0,66 | −1,99 | −0,20 | **−2,39** | 2,37 | 709 |
 | | A4 | +0,33 | 0,00 | 0,00 | −0,05 | −0,31 | −0,06 | **−0,09** | 2,21 | 205 |
 
-*O cenário esperado reproduz a Tabela 1.12, e os saldos favorável e desfavorável reproduzem a faixa publicada nela. Diferenças de até R$ 0,01 mi entre a soma das parcelas e o saldo decorrem de arredondamento.*
+*O cenário esperado reproduz a Tabela 1.3, e os saldos favorável e desfavorável reproduzem a faixa publicada nela. Diferenças de até R$ 0,01 mi entre a soma das parcelas e o saldo decorrem de arredondamento.*
 
 **Leitura dos resultados.** O primeiro ponto que chama atenção é que **só a otimização fica positiva nos três cenários**. Mesmo no desfavorável, aproveitando só metade do estoque parado e pagando frete de transferência mais caro, ela ainda deixa +R$ 0,16 mi por ano. E é a melhor alternativa tanto no esperado quanto no desfavorável.
 
@@ -207,7 +211,7 @@ O cenário em que o CD parece melhor é o favorável, com o CD centralizado em +
 | Aproveitamento de 95% da consolidação de estoques | Quando o prazo entre o CD e a usina entra no estoque de segurança, a consolidação tende a ser menor do que a estimada. |
 | Imposto neutro nas vendas entre CNPJs | O padrão relatado pela Atvos é o empilhamento, que deixa o CD centralizado negativo e o híbrido empatado com a otimização mesmo no favorável. |
 
-**Por isso, a alternativa mais favorável em resultado econômico é a situação atual otimizada.** Ela é a melhor no esperado e no desfavorável, nunca fica negativa e não depende de imóvel, frota ou mudança fiscal. Mesmo no caso mais restrito, com transferências só entre as usinas BRM, continua positiva. O investimento é pequeno (R$ 57,5 mil) e, pelo método de payback da seção 1.2, volta já no primeiro mês da transição, quando a liberação do estoque passa de R$ 0,2 mi. As estruturas novas só a superam no cenário em que tudo dá certo ao mesmo tempo, e sempre por causa de um ganho em compras que também está ao alcance da otimização.
+**Por isso, a alternativa mais favorável em resultado econômico é a situação atual otimizada.** Ela é a melhor no esperado e no desfavorável, nunca fica negativa e não depende de imóvel, frota ou mudança fiscal. Mesmo no caso mais restrito, com transferências só entre as usinas BRM, continua positiva. O investimento é pequeno (R$ 57,5 mil) e, pelo método de payback da seção 1.3, volta já no primeiro mês da transição, quando a liberação do estoque passa de R$ 0,2 mi. As estruturas novas só a superam no cenário em que tudo dá certo ao mesmo tempo, e sempre por causa de um ganho em compras que também está ao alcance da otimização.
 
 **Quando o atendimento entra na conta, o núcleo no Polo Norte é a única estrutura nova que fica perto da otimização.** Ele perde só R$ 0,06 mi por ano no esperado, não tem exposição fiscal, oscila pouco entre cenários e reduz o risco alto de falta em 16% frente à situação atual, contra 12% da otimização sozinha. O ganho é pequeno e concentrado nas quatro usinas BRM, mas é o único que não exige construir nada. O híbrido e o otimizado com híbrido completo, ao contrário, ficam negativos no esperado e pagam um CD novo e uma frota para oito usinas para guardar, basicamente, rolamentos.
 
@@ -408,7 +412,7 @@ Separamos as pendências em três tipos:
 | **Frete contratado e frequência real das entregas** | Tarifa e número de viagens por rota, inclusive a rota semanal do piloto entre as usinas BRM | Contratos vigentes e viagens dos últimos 12 meses | Logística | Etapa 2 (rota do piloto) e etapa 3 |
 | **Capital de giro da transição** | Caixa necessário durante a mudança, como compras antecipadas ou estoque em duas posições ao mesmo tempo | Estimativa mensal para o primeiro ano | Controladoria | Etapa 3 |
 
-*O período de 12 meses para o histórico de paradas é uma proposta da equipe; nenhuma parte do estudo havia fixado esse prazo. Ele coincide com o prazo suposto para liberar o estoque no cálculo do payback (seção 1.2) e cobre o pico de consumo de rolamentos em janeiro e fevereiro, nas reformas da entressafra. Com menos tempo, o histórico deixaria de fora justamente o grupo que mais pesa no núcleo. Se a Atvos já tiver o registro desde 2024, a decisão sobre a etapa 2 pode ser antecipada.*
+*O período de 12 meses para o histórico de paradas é uma proposta da equipe; nenhuma parte do estudo havia fixado esse prazo. Ele coincide com o prazo suposto para liberar o estoque no cálculo do payback (seção 1.3) e cobre o pico de consumo de rolamentos em janeiro e fevereiro, nas reformas da entressafra. Com menos tempo, o histórico deixaria de fora justamente o grupo que mais pesa no núcleo. Se a Atvos já tiver o registro desde 2024, a decisão sobre a etapa 2 pode ser antecipada.*
 
 ### 2.4.2. Confirmações
 
@@ -471,7 +475,7 @@ A seção 2.4 listou o que precisa ser levantado. Esta seção define em que ord
 | **Depois do mês 12: etapa 2, núcleo no Polo Norte (A4)** | Se aprovado, formalizar o piloto no almoxarifado da UMV, com o estoque do núcleo separado do estoque próprio, a rota semanal do piloto e as metas da Tabela 2.23 | Almoxarifado da UMV e Logística |
 | **Com parecer fiscal favorável ou com a CBS em vigor (a partir de 2027): etapa 3** | Reabrir a comparação do CD com os dados reais de paradas, frete e custo da rede e com o CD redimensionado para os quatro grupos | Fiscal e Controladoria |
 
-*Os prazos são uma proposta da equipe. O mês 12 coincide com o período de registro das paradas definido na seção 2.4 e com o prazo suposto para liberar o estoque no cálculo do payback (seção 1.2). Se a Atvos já tiver o histórico de paradas desde 2024, a primeira decisão pode ser antecipada.*
+*Os prazos são uma proposta da equipe. O mês 12 coincide com o período de registro das paradas definido na seção 2.4 e com o prazo suposto para liberar o estoque no cálculo do payback (seção 1.3). Se a Atvos já tiver o histórico de paradas desde 2024, a primeira decisão pode ser antecipada.*
 
 ### 2.5.2. Indicadores de acompanhamento
 
@@ -493,7 +497,7 @@ Como cada indicador é calculado:
 | **Prazo de atendimento** | Cerca de 25 dias, à espera do fornecedor | De 2 a 5 dias nos itens que puderem ser transferidos de outra usina | Até 5 dias nos itens do núcleo, nas usinas BRM | Mensal; almoxarifados e Logística |
 | **Giro de estoque** | 3,3 vezes por ano (cobertura de 3,6 meses); rolamentos, 1,2 vez | 3,9 vezes por ano | 3,9 vezes por ano | Mensal; Planejamento de Materiais |
 
-*Custo total: a taxa de 17,5% ao ano é a do cenário esperado (custo de oportunidade mais perdas); as reduções são os saldos da Tabela 2.3, que já descontam o investimento. Disponibilidade: risco alto pela simulação da seção 1.4 (Tabela 1.19), que ainda não considera pedidos em aberto nem a classificação VED. Prazo: Tabela 2.8. Giro: consumo de nov/2025 a out/2026 (R$ 65,4 mi) dividido pelo estoque de hoje (R$ 19,79 mi) e pelo estoque depois da mudança (R$ 16,77 mi na A0+ e R$ 16,60 mi na A4, Tabela 1.13). Por grupo, o giro atual é de 4,3 vezes em pneus, 2,6 em filtros, 4,8 em lubrificantes e 1,2 em rolamentos (Tabela 3 da comparação dos modelos, Sprint 2). O giro usa o consumo dos últimos 12 meses, e não o da safra 25/26, para poder ser medido mês a mês.*
+*Custo total: a taxa de 17,5% ao ano é a do cenário esperado (custo de oportunidade mais perdas); as reduções são os saldos da Tabela 2.3, que já descontam o investimento. Disponibilidade: risco alto pela simulação da seção 1.4 (Tabela 1.19), que ainda não considera pedidos em aberto nem a classificação VED. Prazo: Tabela 2.8. Giro: consumo de nov/2025 a out/2026 (R$ 65,4 mi) dividido pelo estoque de hoje (R$ 19,79 mi) e pelo estoque depois da mudança (R$ 16,77 mi na A0+ e R$ 16,60 mi na A4, Tabela 1.4). Por grupo, o giro atual é de 4,3 vezes em pneus, 2,6 em filtros, 4,8 em lubrificantes e 1,2 em rolamentos (Tabela 3 da comparação dos modelos, Sprint 2). O giro usa o consumo dos últimos 12 meses, e não o da safra 25/26, para poder ser medido mês a mês.*
 
 Dois indicadores ainda não podem ser medidos com os dados de hoje. O custo total precisa do custo atual dos almoxarifados e do frete, e a disponibilidade medida por requisições precisa do registro de paradas e da classificação VED. Por isso, a linha de base completa deve ser fechada no mês 0, antes de começar a otimização. Sem ela, não há como comprovar o ganho da etapa 1 nem justificar a etapa 2.
 
@@ -517,9 +521,9 @@ Os indicadores só são úteis se cada resultado levar a uma ação. A Tabela 2.
 
 ---
 
-## Fontes
+## 2.6. Fontes
 
-**Documentos do projeto:** AGROTECH INTELI. Comparação final das alternativas e atendimento às unidades; Economia, capital liberado e payback; Planilha de viabilidade e apoio à decisão; Necessidades de materiais MRO; Mapeamento dos fornecedores prioritários; Abastecimento atual e seus custos; Organização dos dados e alternativas do estudo; Comparação dos modelos de abastecimento; Comparação de regiões para o CD; Estimativa do investimento e dos custos de funcionamento; Estimativa de benefícios e impactos; Planilha e conclusão inicial de viabilidade. São Paulo, nov.–dez. 2026.
+**Documentos do projeto:** AGROTECH INTELI. Análise final de viabilidade (comparação final, economia, payback e atendimento às unidades); Planilha de viabilidade e apoio à decisão; Necessidades de materiais MRO; Mapeamento dos fornecedores prioritários; Abastecimento atual e seus custos; Organização dos dados e alternativas do estudo; Comparação dos modelos de abastecimento; Comparação de regiões para o CD; Estimativa do investimento e dos custos de funcionamento; Estimativa de benefícios e impactos; Planilha e conclusão inicial de viabilidade. São Paulo, nov.–dez. 2026.
 
 AGROTECH INTELI. **Comparação final das alternativas e atendimento**: planilha de apoio (Comparacao_Final_Atendimento.xlsx). São Paulo, dez. 2026.
 

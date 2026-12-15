@@ -7,7 +7,10 @@ description: "Sprint 2 do case Atvos: avaliação inicial da viabilidade e compa
 
 # Sprint 2 — Avaliação inicial da viabilidade e comparação de alternativas
 
-**Período:** 16/11 a 27/11/2026
+<div className="doc-meta">
+  <span><strong>Período:</strong> 16/11 a 27/11/2026</span>
+  <span><strong>Entregas:</strong> 5 documentos técnicos</span>
+</div>
 
 Comparar alternativas de abastecimento e regiões candidatas para estimar em quais condições o CD pode valer a pena.
 
@@ -19,7 +22,9 @@ Comparar alternativas de abastecimento e regiões candidatas para estimar em qua
 - [4. Estimativa de benefícios e impactos](./Beneficios_Impactos.md), separando capital liberado pela redução de estoques da economia recorrente, evitando dupla contagem e medindo os efeitos nos prazos de atendimento, na disponibilidade e no risco de falta de materiais.
 - [5. Planilha inicial de viabilidade e conclusão preliminar](./Viabilidade_Inicial.md), com critérios de comparação das regiões e informações ainda necessárias.
 
-> **Nota sobre os recortes de grupos na Sprint 2:** durante a Sprint 2, o estudo passou a avaliar um recorte reduzido de **quatro grupos** (pneus, filtros, lubrificantes e rolamentos), já adotado nos [itens 1](./Comparacao_Modelos.md) e [2](./Comparacao_Regioes_CD.md). Os [itens 3](./Investimento_Custos.md), [4](./Beneficios_Impactos.md) e o modelo financeiro do [item 5](./Viabilidade_Inicial.md) mantêm o recorte oficial da Sprint 1 (**seis grupos**, 3.201 materiais) para preservar a rastreabilidade com a base consolidada até que a Atvos confirme a lista definitiva de códigos; os recortes não são somados entre si e serão unificados na Sprint 3.
+:::info Nota sobre os recortes de grupos na Sprint 2
+Durante a Sprint 2, o estudo passou a avaliar um recorte reduzido de **quatro grupos** (pneus, filtros, lubrificantes e rolamentos), já adotado nos [itens 1](./Comparacao_Modelos.md) e [2](./Comparacao_Regioes_CD.md). Os [itens 3](./Investimento_Custos.md), [4](./Beneficios_Impactos.md) e o modelo financeiro do [item 5](./Viabilidade_Inicial.md) mantêm o recorte oficial da Sprint 1 (**seis grupos**, 3.201 materiais) para preservar a rastreabilidade com a base consolidada até que a Atvos confirme a lista definitiva de códigos; os recortes não são somados entre si e foram unificados na Sprint 3.
+:::
 
 ---
 

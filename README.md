@@ -14,13 +14,14 @@ A **[Atvos](https://atvos.com/)** produz e comercializa etanol, açúcar VHP e e
 
 Avaliar em quais condições a centralização da gestão, armazenagem, controle e distribuição de materiais pode melhorar a eficiência operacional, a governança dos estoques e a disponibilidade de itens essenciais.
 
-O estudo está limitado a **pneus, filtros, lubrificantes, rolamentos, mangueiras e peças de desgaste agrícola**, nas unidades definidas com a Atvos. Inclui análise de consumo desde 2024, estoques, fornecedores, alternativas de abastecimento e análise exploratória de tributos.
+O estudo iniciou com seis categorias (**pneus, filtros, lubrificantes, rolamentos, mangueiras e peças de desgaste agrícola**) e foi consolidado na Sprint 3 no recorte oficial de **quatro grupos** (**pneus, filtros, lubrificantes e rolamentos**) nas oito unidades analisadas da Atvos, mantendo a verificação do escopo original de seis grupos no Anexo A. Inclui análise de consumo desde 2024, estoques, fornecedores, alternativas de abastecimento e análise exploratória de tributos.
 
 Não inclui implantação, projeto de engenharia, planejamento operacional detalhado, modelo financeiro aprofundado, parecer tributário ou abertura de fábricas.
 
 ## 🔗 Links do projeto
 
 - [Documentação no GitHub Pages](https://agrotech-inteli-ati.github.io/2026_02_Atvos/)
+- [Painel executivo interativo](https://atvos.vercel.app/)
 - [Repositório no GitHub](https://github.com/AgroTech-Inteli-ATI/2026_02_Atvos)
 - [Termo de Abertura do Projeto](<Documentação do Projeto/[Inteli] TAP ATVOS.docx.pdf>)
 - [Documento de entregáveis](<Documentação do Projeto/[ATI] ENTREGÁVEIS ATVOS.pdf>)
@@ -114,7 +115,7 @@ Gráficos, mapa ou dashboard são complementos opcionais.
 └── .github/workflows/deploy.yml    # Build e publicação no GitHub Pages
 ```
 
-As pastas das sprints contêm apenas resumos do escopo das entregas. A equipe pode adicionar os próprios documentos, sem um template obrigatório.
+As pastas das sprints organizam a documentação completa entregue ao longo do projeto (diagnóstico, avaliação inicial, viabilidade final, cenários, recomendação, planilha, painel e Anexo A).
 
 ## 🚀 Como executar a documentação
 
@@ -144,15 +145,15 @@ A configuração usa a organização `AgroTech-Inteli-ATI` e o caminho `/2026_02
 
 ## 👥 Equipe
 
-| Integrantes |
+| Integrantes *(ordem alfabética)* |
 |---|
-| Anna Castellini |
-| Julia Jesus Bezerra |
-| Clara Carvalho Rapuano |
-| Arthur Marques de Almeida |
-| Laís Victoria Lopes de Araújo |
-| Gabrielli Marques Battini |
 | Ana Clara da Silva Silvestre |
+| Anna Castellini |
+| Arthur Marques de Almeida |
+| Clara Carvalho Rapuano |
+| Gabrielli Marques Battini |
+| Julia Jesus Bezerra |
+| Laís Victoria Lopes de Araújo |
 
 ### Lideranças
 

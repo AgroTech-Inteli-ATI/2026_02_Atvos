@@ -1,5 +1,5 @@
 ---
-sidebar_position: 4
+sidebar_position: 5
 sidebar_label: 4. Organização dos dados e alternativas
 slug: /sprint-1/organizacao-dados-alternativas
 description: "Organização dos dados e alternativas do estudo: planilha de dados com fontes e datas, alternativas a comparar e lista de dados e suposições para estimar investimento, custos de funcionamento e benefícios."

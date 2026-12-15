@@ -1,5 +1,5 @@
 ---
-sidebar_position: 3
+sidebar_position: 4
 sidebar_label: 3. Abastecimento atual e seus custos
 slug: /sprint-1/abastecimento-atual-e-custos
 description: "Diagnóstico do abastecimento atual de materiais MRO e seus custos: localização das unidades, caminho dos materiais, estoques por almoxarifado, custos atuais e resumo do que foi confirmado e estimado."

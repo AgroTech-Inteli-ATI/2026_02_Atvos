@@ -2,19 +2,28 @@
 sidebar_position: 4
 sidebar_label: 3. Planilha e painel de viabilidade
 slug: /sprint-3/planilha-apoio-decisao
+description: "Planilha editável de viabilidade e apoio à decisão (.xlsx) e painel executivo interativo com cenários, payback, sensibilidade e mapa da rede no recorte de quatro grupos."
 ---
 
 import useBaseUrl from '@docusaurus/useBaseUrl';
 
-# Planilha de viabilidade e apoio à decisão
+# 3. Planilha de viabilidade e apoio à decisão
 
-**Responsáveis: Ana Silvestre e Laís. Atualização: 13/12/2026 (unificação no recorte de quatro grupos).**
+<div className="doc-meta">
+  <span><strong>Referência:</strong> dezembro de 2026 (atualização: 13/12/2026 — unificação no recorte de quatro grupos)</span>
+  <span><strong>Moeda:</strong> reais correntes de 2026</span>
+  <span><strong>Recorte:</strong> quatro grupos (pneus, filtros, lubrificantes e rolamentos)</span>
+  <span><strong>Responsáveis:</strong> Ana Clara da Silva Silvestre e Laís Victoria Lopes de Araújo</span>
+</div>
 
-<p><a href={useBaseUrl('/painel/assets/Planilha_Viabilidade_CD_MRO_Atvos.xlsx')}>Baixar a planilha editável (.xlsx)</a> | <a href={useBaseUrl('/painel/')}>Abrir o painel interativo</a></p>
+<div className="case-actions">
+  <a className="case-btn case-btn--primary" href={useBaseUrl('/painel/assets/Planilha_Viabilidade_CD_MRO_Atvos.xlsx')}>Baixar a planilha editável (.xlsx)</a>
+  <a className="case-btn case-btn--accent" href="https://atvos.vercel.app/" target="_blank" rel="noopener noreferrer">Abrir o painel interativo</a>
+</div>
 
 A planilha consolida as alternativas A0, A0+, A1, A2, A3 e A4 da [análise de cenários](./Cenarios_Recomendacao.md). Investimentos, custos e benefícios são hipóteses da equipe, ainda sujeitas a cotações e validação. Não representam custos contratados ou ganhos realizados.
 
-## Uso e atualização
+## 3.1. Uso e atualização
 
 1. Na aba `2_Viabilidade_Payback`, escolha o cenário na célula **B3**.
 2. Na aba `1_Premissas_Fontes`, atualize as entradas por alternativa e cenário nas **linhas 41 a 76**. Registre a fonte, a data e a condição na coluna I. Os valores monetários estão em **R$ mil**.
@@ -22,28 +31,30 @@ A planilha consolida as alternativas A0, A0+, A1, A2, A3 e A4 da [análise de ce
 4. Preencha tributos e giro nas linhas **16 e 23** das colunas de cada alternativa apenas com dados compatíveis com o escopo. Zero no arquivo inicial significa exclusão por hipótese, não confirmação de neutralidade ou ausência de necessidade de caixa.
 5. Confira a comparação, os gráficos e a aba `6_Fluxo_Mensal`. O arquivo abre no cenário esperado. Ao mudar um custo, verifique a alteração no caixa recorrente e no fluxo acumulado.
 
+:::note Sincronização entre planilha e painel
 O painel é uma cópia dos dados do estudo. Alterar o Excel não modifica automaticamente o site. Para atualizar ambos, replique as premissas em `src/js/data.js`, execute os testes e gere novamente o site conforme `src/README.md`.
+:::
 
-## Critérios de leitura
+## 3.2. Critérios de leitura
 
 - **Saldo econômico:** inclui o custo de oportunidade do estoque liberado. O custo anual equivalente (CAE) incorpora o investimento na comparação anual.
 - **Caixa operacional:** inclui compras, frete, custos e perdas evitadas. Exclui o custo de oportunidade e o capital liberado uma única vez.
-- **Payback operacional:** primeiro mês de caixa acumulado não negativo. Na planilha (`.xlsx`), o horizonte é fixado em 60 meses para comparação uniforme; nos relatórios finais e no painel interativo, o cenário favorável/otimista também avalia horizonte de 10 anos (120 meses). Usa perdas evitadas crescentes conforme o estoque é liberado linearmente nos 12 primeiros meses. O descontado usa taxa anual equivalente mensal.
+- **Payback operacional:** primeiro mês de caixa acumulado não negativo, dentro de 60 meses na planilha (`.xlsx`, para comparação uniforme); nos relatórios finais (seções 1.3 e 2.1), o cenário favorável também avalia horizonte de 10 anos (120 meses). Usa perdas evitadas crescentes conforme o estoque é liberado linearmente nos 12 primeiros meses. O descontado usa taxa anual equivalente mensal.
 - **Com capital liberado:** adiciona a liberação uma vez durante a transição. Um primeiro cruzamento positivo pode voltar a ficar negativo; leia o saldo no final do horizonte.
 - **Incremental frente à A0+:** compara o fluxo total de cada alternativa com o da otimização sem CD. Evita atribuir ao CD o benefício que já seria obtido pela otimização.
 
-## Escopos e limitações
+## 3.3. Escopos e limitações
 
-Na planilha (`.xlsx`), financeiro e risco de falta usam o recorte oficial de **quatro grupos** (pneus, filtros, lubrificantes e rolamentos) das seções 1 e 2: estoque de R$ 19,79 milhões, consumo de R$ 58,37 milhões por ano e 4.262 combinações de unidade e material, com 569 de risco alto na situação atual. As entradas por alternativa e cenário reproduzem a [Tabela 2.4](./Cenarios_Recomendacao.md), que por sua vez reproduz a [Tabela 1.12](./Comparacao_Final_Atendimento.md) no cenário esperado. No painel interativo, também é possível alternar para o recorte ampliado de **seis grupos** e comparar ambos lado a lado, conforme o [Anexo 4](./Anexo_Seis_Grupos.md).
+Na planilha (`.xlsx`), financeiro e risco de falta usam o recorte oficial de **quatro grupos** (pneus, filtros, lubrificantes e rolamentos) das seções 1 e 2: estoque de R$ 19,79 milhões, consumo de R$ 58,37 milhões por ano e 4.262 combinações de unidade e material, com 569 de risco alto na situação atual. As entradas por alternativa e cenário reproduzem a [Tabela 2.4](./Cenarios_Recomendacao.md), que por sua vez reproduz a [Tabela 1.3](./Analise_Final_Viabilidade.md) no cenário esperado. No painel interativo, também é possível alternar para o recorte ampliado de **seis grupos** e comparar ambos lado a lado, conforme o [Anexo A](./Anexo_Seis_Grupos.md).
 
-As parcelas estão em R$ mil com uma casa decimal, como na planilha da comparação final. Por isso, alguns totais podem diferir em até R$ 0,01 milhão das tabelas publicadas, que estão arredondadas. Na A4, por exemplo, capital de R$ 3,19 milhões, perdas de 4%, equipe de R$ 44 mil e frete de R$ 100 mil produzem **−R$ 16 mil/ano de caixa**, o mesmo valor da página de economia, capital liberado e payback.
+As parcelas estão em R$ mil com uma casa decimal, como na planilha da comparação final. Por isso, alguns totais podem diferir em até R$ 0,01 milhão das tabelas publicadas, que estão arredondadas. Na A4, por exemplo, capital de R$ 3,19 milhões, perdas de 4%, equipe de R$ 44 mil e frete de R$ 100 mil produzem **−R$ 16 mil/ano de caixa**, o mesmo valor da [seção 1.2](./Analise_Final_Viabilidade.md).
 
 O ranking de regiões segue suspenso na planilha (e exibido apenas em caráter indicativo na Tabela 2.15 e no painel) até confirmar custos comparáveis, parecer fiscal e SLA. As distâncias do mapa são referências do estudo. Disponibilidade real, pedidos em aberto, criticidade VED, fretes contratados e giro de transição continuam pendentes.
 
-## Fontes utilizadas
+## 3.4. Fontes utilizadas
 
+- [Análise final de viabilidade, Tabelas 1.3, 1.7 a 1.10 e 1.16 a 1.18](./Analise_Final_Viabilidade.md): comparação final de investimento, custos e benefícios, separação de caixa e oportunidade, cronograma indicativo de payback, consumo, risco e distâncias por unidade.
 - [Cenários e recomendação final, Tabelas 2.2 a 2.4 e 2.7](./Cenarios_Recomendacao.md): premissas financeiras e exposição fiscal.
-- [Economia, capital liberado e payback, Tabelas 1.1 a 1.4](./Analise_Final_Viabilidade.md): separação de caixa e oportunidade e cronograma indicativo.
-- [Comparação final, Tabelas 1.16 a 1.18](./Comparacao_Final_Atendimento.md): consumo, risco e distâncias por unidade.
+- [Anexo A — A decisão com seis grupos](./Anexo_Seis_Grupos.md): verificação de sensibilidade no escopo original de seis grupos.
 
 As análises derivam das bases internas da Atvos recebidas em 09 e 11/11/2026. A classificação oficial dos códigos e as hipóteses operacionais ainda precisam de confirmação.

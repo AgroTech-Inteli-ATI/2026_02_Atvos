@@ -1,7 +1,6 @@
 /**
  * Dados oficiais consolidados das análises finais (recortes de 4 e 6 grupos).
- * Fontes: Analise_Final_Viabilidade.md, Comparacao_Final_Atendimento.md,
- *         Cenarios_Recomendacao.md e Anexo_Seis_Grupos.md.
+ * Fontes: Analise_Final_Viabilidade.md, Cenarios_Recomendacao.md e Anexo_Seis_Grupos.md.
  */
 (function (root) {
   'use strict';
@@ -30,7 +29,7 @@
       docLabel: 'Esperado',
       horizonYears: 5,
       lossRate: 0.04,
-      description: 'Cenário-base das análises finais de viabilidade (Tabelas 1.12, 2.4 e 4.4).',
+      description: 'Cenário-base das análises finais de viabilidade (Tabelas 1.3, 2.4 e A.4).',
       multipliers: {
         stockReduction: 1,
         purchasingGain: 1,
@@ -1344,49 +1343,49 @@
       topic: 'Base financeira (4 grupos · oficial)',
       value: 'Estoque R$ 19,79 mi · consumo R$ 58,37 mi/ano · 2.475 itens',
       status: 'documentado',
-      source: 'Comparação final (Tabela 1.12); Cenários (Tabelas 2.2–2.4); bases Atvos 09 e 11/11/2026',
+      source: 'Análise final de viabilidade (Tabela 1.3); Cenários (Tabelas 2.2–2.4); bases Atvos 09 e 11/11/2026',
       nextStep: 'Confirmar lista oficial de códigos dos 4 grupos com a Atvos',
     },
     {
       topic: 'Base financeira (6 grupos · ampliado)',
       value: 'Estoque R$ 23,96 mi · consumo R$ 72,35 mi/ano · 3.201 itens',
       status: 'documentado',
-      source: 'Anexo 4 (Tabelas 4.1–4.15); Estimativa de Benefícios e Impactos',
+      source: 'Anexo A (Tabelas A.1–A.15); Estimativa de Benefícios e Impactos',
       nextStep: 'Decidir se Transmissão e Desgaste voltam ao escopo na Etapa 2',
     },
     {
       topic: 'Atendimento e materiais essenciais',
       value: '4g: 569 → 499 / 290 / 398 / 477 · 6g: 712 → 637 / 366 / 486 / 604',
       status: 'documentado',
-      source: 'Comparação final (Tabelas 1.16–1.19); Anexo 4 (Tabelas 4.10–4.12)',
+      source: 'Análise final de viabilidade (Tabelas 1.16–1.19); Anexo A (Tabelas A.10–A.12)',
       nextStep: 'Validar classificação VED, pedidos em aberto e pneus críticos no núcleo',
     },
     {
       topic: 'Investimento, custos e capital liberado',
-      value: 'Tabelas 1.11, 1.12, 2.4 e 4.4 (hipóteses paramétricas)',
+      value: 'Tabelas 1.2, 1.3, 2.4 e A.4 (hipóteses paramétricas)',
       status: 'estimativa',
-      source: 'Cenários e recomendação final; Anexo 4',
+      source: 'Cenários e recomendação final; Anexo A',
       nextStep: 'Obter cotações, frete contratado e cronograma real de liberação',
     },
     {
       topic: 'Caixa, oportunidade e payback (3 leituras)',
       value: 'Perdas 3%–5% · oportunidade 12%–15% · TMA 13,5% a.a.',
       status: 'estimativa',
-      source: 'Economia, capital liberado e payback (Tabelas 1.1–1.9 e 4.13)',
+      source: 'Análise final de viabilidade (Tabelas 1.7–1.15 e A.13)',
       nextStep: 'Validar taxas com Finanças e confirmar efeito do piloto na base',
     },
     {
       topic: 'Tributos, paradas evitadas e capital de giro',
-      value: 'Excluídos do caso-base; estresse fiscal nas Tabelas 2.7 e 4.8',
+      value: 'Excluídos do caso-base; estresse fiscal nas Tabelas 2.7 e A.8',
       status: 'pendente',
-      source: 'Cenários (Tabela 2.7 e 2.11); Anexo 4 (Tabela 4.8)',
+      source: 'Cenários (Tabela 2.7 e 2.11); Anexo A (Tabela A.8)',
       nextStep: 'Emitir parecer fiscal formal e registrar 12 meses de paradas por falta',
     },
     {
       topic: 'Regiões e distâncias (Polo Norte)',
       value: 'UMV: UAE 138 km, UCR 124 km, UAT 105 km · Mineiros 4,57/5,0',
       status: 'estimativa',
-      source: 'Cenários (Tabelas 2.15–2.16); Comparação final (Tabela 1.17)',
+      source: 'Cenários (Tabelas 2.15–2.16); Análise final de viabilidade (Tabela 1.17)',
       nextStep: 'Validar capacidade da UMV, filtro fiscal e SLA (ranking indicativo)',
     },
   ];

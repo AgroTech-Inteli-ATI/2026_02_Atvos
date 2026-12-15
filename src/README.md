@@ -29,4 +29,4 @@ O `prebuild` (`scripts/prepare-dashboard.cjs`) copia recursivamente `src/index.h
 
 ## Fontes e conciliação
 
-Os valores de **4 Grupos** conciliam com `Analise_Final_Viabilidade.md` (Tabelas 1.1–1.9), `Comparacao_Final_Atendimento.md` (Tabelas 1.10–1.20) e `Cenarios_Recomendacao.md` (Tabelas 2.1–2.24). Os valores de **6 Grupos** conciliam com `Anexo_Seis_Grupos.md` (Tabelas 4.1–4.15). Diferenças de até R$ 0,01 mi entre somas de parcelas e totais publicados decorrem de arredondamento.
+Os valores de **4 Grupos** conciliam com `Analise_Final_Viabilidade.md` (Tabelas 1.1–1.20) e `Cenarios_Recomendacao.md` (Tabelas 2.1–2.24). Os valores de **6 Grupos** conciliam com `Anexo_Seis_Grupos.md` (Tabelas A.1–A.15). Diferenças de até R$ 0,01 mi entre somas de parcelas e totais publicados decorrem de arredondamento.

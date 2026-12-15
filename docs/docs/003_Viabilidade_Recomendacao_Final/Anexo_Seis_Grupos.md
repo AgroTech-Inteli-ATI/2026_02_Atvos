@@ -1,39 +1,43 @@
 ---
 sidebar_position: 5
-sidebar_label: 4. Anexo — A decisão com seis grupos
+sidebar_label: Anexo A — A decisão com seis grupos
 slug: /sprint-3/anexo-seis-grupos
 description: "Comparação da decisão nos recortes de quatro e de seis grupos de materiais MRO: base de dados, resultado econômico, sensibilidade, atendimento às unidades e aos materiais essenciais, impostos, payback, tratamento dos dois grupos adicionais e veredito de cada alternativa."
 ---
 
-# 4. Anexo — A decisão com seis grupos
+# Anexo A — A decisão com seis grupos
 
-**Referência:** dezembro de 2026 · **Moeda:** reais correntes de 2026, sem correção monetária · **Recortes comparados:** quatro grupos (escopo oficial) e seis grupos (escopo original do estudo).
+<div className="doc-meta">
+  <span><strong>Referência:</strong> dezembro de 2026</span>
+  <span><strong>Moeda:</strong> reais correntes de 2026, sem correção monetária</span>
+  <span><strong>Recortes comparados:</strong> quatro grupos (escopo oficial) e seis grupos (escopo original do estudo)</span>
+</div>
 
 Este anexo não muda a recomendação do estudo. Ele existe para responder a uma pergunta que surgiu na revisão: **a decisão seria a mesma se o estudo tivesse mantido os seis grupos originais?** Em vez de repetir as seções 1 e 2 em outro recorte, ele coloca os dois recortes lado a lado, com as mesmas alternativas, as mesmas premissas e os mesmos três cenários, e traz em uma só página tudo o que é preciso para reproduzir a comparação.
 
 | Seção | Pergunta |
 | --- | --- |
-| **4.1. Por que comparar os dois recortes** | O que os dois grupos retirados do escopo poderiam mudar na decisão? |
-| **4.2. O que muda na base de dados** | Quanto de estoque, consumo e risco cada recorte cobre, e como são os dois grupos adicionais? |
-| **4.3. Como a comparação foi feita** | De onde vem cada número, o que foi recalculado e o que não pode ser comparado diretamente? |
-| **4.4. Resultado econômico** | Como fica o saldo de cada alternativa nos três cenários, o que mais pesa nele e qual o efeito do imposto? |
-| **4.5. Atendimento às unidades e aos materiais essenciais** | O que muda no risco de falta por unidade, por grupo e nos materiais de que a operação mais depende? |
-| **4.6. Payback** | O prazo de retorno de cada alternativa muda com seis grupos? |
-| **4.7. Tratamento dos dois grupos adicionais** | Se transmissão e mangueiras e desgaste agrícola voltarem ao escopo, onde cada um deve ficar? |
-| **4.8. O que muda e o que não muda** | A leitura muda em algum ponto relevante para a decisão? |
-| **4.9. Veredito nos dois recortes** | A recomendação se mantém? |
+| **A.1. Por que comparar os dois recortes** | O que os dois grupos retirados do escopo poderiam mudar na decisão? |
+| **A.2. O que muda na base de dados** | Quanto de estoque, consumo e risco cada recorte cobre, e como são os dois grupos adicionais? |
+| **A.3. Como a comparação foi feita** | De onde vem cada número, o que foi recalculado e o que não pode ser comparado diretamente? |
+| **A.4. Resultado econômico** | Como fica o saldo de cada alternativa nos três cenários, o que mais pesa nele e qual o efeito do imposto? |
+| **A.5. Atendimento às unidades e aos materiais essenciais** | O que muda no risco de falta por unidade, por grupo e nos materiais de que a operação mais depende? |
+| **A.6. Payback** | O prazo de retorno de cada alternativa muda com seis grupos? |
+| **A.7. Tratamento dos dois grupos adicionais** | Se transmissão e mangueiras e desgaste agrícola voltarem ao escopo, onde cada um deve ficar? |
+| **A.8. O que muda e o que não muda** | A leitura muda em algum ponto relevante para a decisão? |
+| **A.9. Veredito nos dois recortes** | A recomendação se mantém? |
 
 ---
 
-## 4.1. Por que comparar os dois recortes
+## A.1. Por que comparar os dois recortes
 
 O estudo começou com seis grupos de materiais: pneus, filtros, lubrificantes, rolamentos, mangueiras e peças de desgaste agrícola. Na Sprint 2, o escopo foi reduzido a quatro, e transmissão e mangueiras e desgaste agrícola saíram. As seções 1 e 2 já estão nesse recorte oficial.
 
 A pergunta da revisão faz sentido porque os dois grupos retirados não são neutros. **Transmissão e mangueiras** é um grupo de uso esporádico, com muito estoque parado e repetido entre as usinas, o mesmo perfil dos rolamentos e exatamente o tipo de material que um ponto central resolve melhor. Sem ele, o CD do modelo híbrido ficou com basicamente um grupo para guardar. **Desgaste agrícola**, ao contrário, é um grupo de uso contínuo e muito sazonal, que tende a ficar na usina em qualquer alternativa. Se algum recorte favorece o CD, é o de seis grupos, e por isso ele é o teste mais exigente para a recomendação.
 
-## 4.2. O que muda na base de dados
+## A.2. O que muda na base de dados
 
-**Tabela 4.1 – Os dois recortes**
+**Tabela A.1 – Os dois recortes**
 
 | Indicador | Quatro grupos (escopo oficial) | Seis grupos (escopo original) | Diferença |
 | --- | ---: | ---: | ---: |
@@ -47,7 +51,7 @@ A pergunta da revisão faz sentido porque os dois grupos retirados não são neu
 | Teto do potencial sem CD (R$ mi) | 4,32 | 4,93 | +0,61 |
 | Combinações com risco alto de falta hoje | 569 | 712 | +143 |
 
-**Tabela 4.2 – Perfil dos dois grupos que entram no recorte de seis grupos**
+**Tabela A.2 – Perfil dos dois grupos que entram no recorte de seis grupos**
 
 | Indicador | Transmissão e mangueiras | Desgaste agrícola |
 | --- | ---: | ---: |
@@ -64,7 +68,7 @@ A pergunta da revisão faz sentido porque os dois grupos retirados não são neu
 
 *Fonte: bases de planejamento de materiais da Atvos (09 e 11/11/2026), com as mesmas regras de recorte e valorização usadas em todo o estudo; perfis de uso, sazonalidade e fornecedores conforme o diagnóstico de materiais e o mapeamento de fornecedores.*
 
-## 4.3. Como a comparação foi feita
+## A.3. Como a comparação foi feita
 
 **As alternativas, as premissas e os cenários são os mesmos nos dois recortes.** As faixas de ganho em compras, frete, instalação e redução de estoques são as da Tabela 2.2, e o porte, o investimento e o frete dos CDs seguem a mesma hipótese nos dois casos. Essa hipótese foi dimensionada para seis grupos, o que torna o recorte de seis grupos o mais favorável ao CD.
 
@@ -72,8 +76,8 @@ A pergunta da revisão faz sentido porque os dois grupos retirados não são neu
 
 | Informação | Quatro grupos | Seis grupos |
 | --- | --- | --- |
-| Saldo, capital e risco da A0+, do A1, do A2 e do A3 | Seções 1 e 2 (Tabelas 1.12, 2.3 e 2.4) | Mesmas regras de cálculo, com os valores por grupo da estimativa de benefícios; a composição completa está na Tabela 4.4 |
-| A4 Otimizado + núcleo no Polo Norte | Calculada juntando estoque e demanda só das usinas BRM (seção 1.3) | **Recalculada neste anexo pelo mesmo método**, nos seis grupos |
+| Saldo, capital e risco da A0+, do A1, do A2 e do A3 | Seções 1 e 2 (Tabelas 1.3, 2.3 e 2.4) | Mesmas regras de cálculo, com os valores por grupo da estimativa de benefícios; a composição completa está na Tabela A.4 |
+| A4 Otimizado + núcleo no Polo Norte | Calculada juntando estoque e demanda só das usinas BRM (seção 1.1) | **Recalculada neste anexo pelo mesmo método**, nos seis grupos |
 | Risco por unidade, por grupo e materiais essenciais | Seção 1.4 | Estimativa de benefícios (A0, A0+, A1 e A2) e simulação deste anexo (A4 e materiais essenciais) |
 | Participação dos CNPJs e otimização restrita à BRM | Calculadas a partir das bases da Atvos | Calculadas a partir das bases da Atvos |
 
@@ -83,11 +87,11 @@ Em seis grupos, a consolidação entre as usinas BRM é de R$ 0,21 mi nos grupos
 
 **O que não pode ser comparado diretamente.** O risco de falta parte de bases diferentes (569 combinações com risco alto hoje em quatro grupos e 712 em seis). Por isso, o atendimento é comparado pela variação percentual e pelo número de combinações que cada alternativa elimina, e não pelo total.
 
-## 4.4. Resultado econômico nos dois recortes
+## A.4. Resultado econômico nos dois recortes
 
-### 4.4.1. Saldo por cenário
+### A.4.1. Saldo por cenário
 
-**Tabela 4.3 – Saldo anual frente à situação atual, com investimento, antes de tributos (R$ mi/ano)**
+**Tabela A.3 – Saldo anual frente à situação atual, com investimento, antes de tributos (R$ mi/ano)**
 
 | Alternativa | Favorável: 4 grupos / 6 grupos | Esperado: 4 grupos / 6 grupos | Desfavorável: 4 grupos / 6 grupos | Positivo em quantos cenários: 4 / 6 grupos |
 | --- | --- | --- | --- | :---: |
@@ -97,7 +101,7 @@ Em seis grupos, a consolidação entre as usinas BRM é de R$ 0,21 mi nos grupos
 | A3 Otimizado + híbrido completo | +1,53 / +2,08 | −0,26 / +0,04 | −2,39 / −2,28 | 1 / 2 |
 | A4 Otimizado + núcleo no Polo Norte | +0,65 / +0,78 | +0,36 / +0,45 | −0,09 / −0,03 | 2 / 2 |
 
-**Tabela 4.4 – Composição do saldo em seis grupos (R$ mi/ano)**
+**Tabela A.4 – Composição do saldo em seis grupos (R$ mi/ano)**
 
 | Cenário | Alternativa | Economia de estoque | Ganho em compras | Alívio no frete de entrada | Equipe, espaço e sistemas | Frete de distribuição e transferências | Custo anual do investimento | **Saldo** | Capital liberado, efeito único (R$ mi) | Investimento (R$ mil) |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -119,7 +123,7 @@ Em seis grupos, a consolidação entre as usinas BRM é de R$ 0,21 mi nos grupos
 
 *Mesmas premissas da Tabela 2.2, aplicadas a consumo de R$ 72,35 mi/ano, compras de R$ 20,76 mi/ano nos grupos pulverizados (filtros, rolamentos e transmissão) e R$ 51,59 mi/ano nos concentrados (pneus, lubrificantes e desgaste agrícola), e potencial sem CD de R$ 4,93 mi. No A3, as transferências da otimização que não passam pelo CD correspondem a 50% do estoque transferível (fora rolamentos e transmissão). Diferenças de até R$ 0,01 mi entre a soma das parcelas e o saldo decorrem de arredondamento. A composição em quatro grupos está na Tabela 2.4.*
 
-**Tabela 4.5 – Diferença frente à A0+ (R$ mi/ano) e capital liberado no esperado (R$ mi)**
+**Tabela A.5 – Diferença frente à A0+ (R$ mi/ano) e capital liberado no esperado (R$ mi)**
 
 | Alternativa | Favorável: 4 / 6 grupos | Esperado: 4 / 6 grupos | Desfavorável: 4 / 6 grupos | Capital liberado no esperado: 4 / 6 grupos | Parcela do capital que a A0+ já libera: 4 / 6 grupos |
 | --- | --- | --- | --- | --- | --- |
@@ -129,13 +133,13 @@ Em seis grupos, a consolidação entre as usinas BRM é de R$ 0,21 mi nos grupos
 | A3 Otimizado + híbrido completo | +0,87 / +1,31 | −0,67 / −0,44 | −2,55 / −2,48 | 3,64 / 4,32 | 83% / 80% |
 | A4 Otimizado + núcleo no Polo Norte | −0,01 / +0,01 | −0,06 / −0,04 | −0,24 / −0,23 | 3,19 / 3,72 | 95% / 93% |
 
-**Leitura dos resultados.** Com seis grupos, todas as alternativas melhoram, e as estruturas novas melhoram mais do que a otimização. O motivo é o que a seção 4.1 antecipava: transmissão e mangueiras dá ao CD mais estoque repetido para consolidar e mais gasto pulverizado para negociar, e o porte do CD, dimensionado para seis grupos, passa a ser usado por completo. A maior mudança é a do híbrido, que sai de −R$ 0,18 mi para +R$ 0,11 mi por ano no esperado, e a do otimizado com híbrido completo, que sai de −R$ 0,26 mi para +R$ 0,04 mi.
+**Leitura dos resultados.** Com seis grupos, todas as alternativas melhoram, e as estruturas novas melhoram mais do que a otimização. O motivo é o que a seção A.1 antecipava: transmissão e mangueiras dá ao CD mais estoque repetido para consolidar e mais gasto pulverizado para negociar, e o porte do CD, dimensionado para seis grupos, passa a ser usado por completo. A maior mudança é a do híbrido, que sai de −R$ 0,18 mi para +R$ 0,11 mi por ano no esperado, e a do otimizado com híbrido completo, que sai de −R$ 0,26 mi para +R$ 0,04 mi.
 
 O que não muda é a posição relativa. Mesmo no recorte mais favorável ao CD, **a otimização continua sendo a melhor alternativa no esperado e no desfavorável** e continua sendo a única positiva nos três cenários. O híbrido fica positivo no esperado, mas R$ 0,38 mi por ano abaixo da otimização, e a otimização sozinha continua liberando 80% do capital que ele liberaria.
 
-### 4.4.2. Sensibilidade e pontos de equilíbrio
+### A.4.2. Sensibilidade e pontos de equilíbrio
 
-**Tabela 4.6 – Saldo do cenário esperado em seis grupos quando só uma variável muda (R$ mi/ano, valor favorável / valor desfavorável)**
+**Tabela A.6 – Saldo do cenário esperado em seis grupos quando só uma variável muda (R$ mi/ano, valor favorável / valor desfavorável)**
 
 | Variável alterada | A0+ | A1 | A2 | A3 | A4 |
 | --- | --- | --- | --- | --- | --- |
@@ -147,7 +151,7 @@ O que não muda é a posição relativa. Mesmo no recorte mais favorável ao CD,
 
 *Em negrito, os casos em que a alternativa fica acima da A0+ na mesma situação. A sensibilidade em quatro grupos está na Tabela 2.5.*
 
-**Tabela 4.7 – Pontos de equilíbrio no cenário esperado**
+**Tabela A.7 – Pontos de equilíbrio no cenário esperado**
 
 | Pergunta | Quatro grupos | Seis grupos |
 | --- | --- | --- |
@@ -159,11 +163,11 @@ O que não muda é a posição relativa. Mesmo no recorte mais favorável ao CD,
 
 *Referência de distância: o melhor ponto para um CD de oito usinas fica a 307 km em média; um estoque dentro do Polo Norte fica a 97 a 104 km das usinas BRM.*
 
-**Leitura dos resultados.** A sensibilidade em seis grupos tem o mesmo desenho da de quatro grupos, com uma diferença importante: o híbrido passa a superar a otimização também com frete favorável (+R$ 0,66 mi contra +R$ 0,53 mi), e não só com ganho em compras favorável. Na prática, isso significa que, com seis grupos, um híbrido com distâncias curtas pode valer mais que a otimização. A Tabela 4.7 mostra o tamanho dessa distância: cerca de 122 km, compatível com um estoque no Polo Norte atendendo as usinas BRM, que é justamente o desenho da A4. O CD centralizado continua sem saída: só supera a otimização com frete e volume atendido favoráveis juntos. E, como nos quatro grupos, **sem o ganho em compras nenhuma estrutura nova supera a otimização, nem no cenário favorável**.
+**Leitura dos resultados.** A sensibilidade em seis grupos tem o mesmo desenho da de quatro grupos, com uma diferença importante: o híbrido passa a superar a otimização também com frete favorável (+R$ 0,66 mi contra +R$ 0,53 mi), e não só com ganho em compras favorável. Na prática, isso significa que, com seis grupos, um híbrido com distâncias curtas pode valer mais que a otimização. A Tabela A.7 mostra o tamanho dessa distância: cerca de 122 km, compatível com um estoque no Polo Norte atendendo as usinas BRM, que é justamente o desenho da A4. O CD centralizado continua sem saída: só supera a otimização com frete e volume atendido favoráveis juntos. E, como nos quatro grupos, **sem o ganho em compras nenhuma estrutura nova supera a otimização, nem no cenário favorável**.
 
-### 4.4.3. Imposto e otimização restrita à BRM
+### A.4.3. Imposto e otimização restrita à BRM
 
-**Tabela 4.8 – Saldo com empilhamento de impostos e com transferências restritas às usinas BRM (R$ mi/ano)**
+**Tabela A.8 – Saldo com empilhamento de impostos e com transferências restritas às usinas BRM (R$ mi/ano)**
 
 | Alternativa | Consumo entre CNPJs (R$ mi/ano): 4 / 6 grupos | Imposto no empilhamento: 4 / 6 grupos | Favorável: 4 / 6 grupos | Esperado: 4 / 6 grupos | Desfavorável: 4 / 6 grupos |
 | --- | --- | --- | --- | --- | --- |
@@ -177,11 +181,11 @@ O que não muda é a posição relativa. Mesmo no recorte mais favorável ao CD,
 
 **Leitura dos resultados.** Mais grupos significam mais material cruzando CNPJs, e o imposto pesa ainda mais em seis grupos: no empilhamento, o CD centralizado perderia R$ 10,4 mi por ano no esperado, e o híbrido, que era positivo, passaria a −R$ 1,42 mi. Mesmo no favorável, com empilhamento, o híbrido (+R$ 0,59 mi) fica abaixo da otimização. Com as transferências restritas à BRM, a otimização continua positiva nos três cenários nos dois recortes.
 
-## 4.5. Atendimento às unidades e aos materiais essenciais
+## A.5. Atendimento às unidades e aos materiais essenciais
 
-### 4.5.1. Risco de falta no total
+### A.5.1. Risco de falta no total
 
-**Tabela 4.9 – Risco alto de falta no esperado**
+**Tabela A.9 – Risco alto de falta no esperado**
 
 | Alternativa | Variação frente à situação atual: 4 / 6 grupos | Combinações eliminadas frente à A0+: 4 / 6 grupos | Paradas evitadas por ano para empatar com a A0+: 4 / 6 grupos (R$) | Custo por combinação eliminada: 4 / 6 grupos (R$ mil/ano) |
 | --- | --- | --- | --- | --- |
@@ -191,9 +195,9 @@ O que não muda é a posição relativa. Mesmo no recorte mais favorável ao CD,
 | A3 Otimizado + híbrido completo | −30% / −32% | 101 / 151 | 0,67 mi / 0,44 mi | 6,6 / 2,9 |
 | A4 Otimizado + núcleo no Polo Norte | −16% / −15% | 22 / ≈ 33 | 57 mil / 38 mil | 2,6 / 1,2 |
 
-### 4.5.2. Risco por unidade e por grupo
+### A.5.2. Risco por unidade e por grupo
 
-**Tabela 4.10 – Combinações com risco alto por unidade em seis grupos (esperado)**
+**Tabela A.10 – Combinações com risco alto por unidade em seis grupos (esperado)**
 
 | Unidade | CNPJ | A0 | A0+ | A1 | A2 / A3 | A4 |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
@@ -209,7 +213,7 @@ O que não muda é a posição relativa. Mesmo no recorte mais favorável ao CD,
 | *Subtotal CNPJ próprio* | | *388* | *351* | *213* | *258* | *351* |
 | **Total** | | **712** | **637** | **366** | **486** | **≈ 604** |
 
-**Tabela 4.11 – Combinações com risco alto por grupo em seis grupos (esperado)**
+**Tabela A.11 – Combinações com risco alto por grupo em seis grupos (esperado)**
 
 | Grupo | A0 | A0+ | A1 | A2 / A3 | A4 |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -225,9 +229,9 @@ O que não muda é a posição relativa. Mesmo no recorte mais favorável ao CD,
 
 **Leitura dos resultados.** O padrão por unidade é o mesmo dos quatro grupos. O núcleo no Polo Norte só mexe nas usinas BRM (de 286 para 253 combinações), e as quatro usinas de CNPJ próprio ficam como na otimização, com 58% do risco alto que sobra (55% em quatro grupos). O híbrido melhora mais justamente as usinas em que cada envio seria uma venda entre CNPJs: 62% da redução de risco dele frente à otimização acontece em URC, USL, UEL e UCP (59% em quatro grupos). Por grupo, transmissão e mangueiras se comporta como rolamentos: o estoque conjunto das oito usinas resolve quase todo o risco (de 84 para 34), e o núcleo das usinas BRM resolve uma parte menor (de 84 para 75). Desgaste agrícola muda pouco em qualquer alternativa, porque é um grupo de uso contínuo que fica na usina.
 
-### 4.5.3. Materiais essenciais
+### A.5.3. Materiais essenciais
 
-**Tabela 4.12 – Como cada alternativa atende os materiais essenciais no esperado (4 grupos / 6 grupos)**
+**Tabela A.12 – Como cada alternativa atende os materiais essenciais no esperado (4 grupos / 6 grupos)**
 
 | Materiais essenciais | Tamanho: 4 / 6 grupos | A0 | A0+ | A1 | A2 / A3 | A4 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -240,9 +244,9 @@ O que não muda é a posição relativa. Mesmo no recorte mais favorável ao CD,
 
 **Leitura dos resultados.** Os materiais essenciais contam a mesma história nos dois recortes. Só o CD centralizado reduz de forma relevante o risco dos itens de uso frequente e de maior valor, e ele faz isso tirando da usina os itens de uso contínuo. Os críticos de alto valor e baixo giro são praticamente os mesmos: a lacuna dos pneus críticos, que nem o híbrido nem o núcleo cobrem, continua existindo com seis grupos. E a falta estrutural cresce, porque transmissão e mangueiras acrescenta 66 materiais em que o estoque da rede inteira já não cobre o prazo do fornecedor; para esses itens, como para os lubrificantes, a solução é rever estoque mínimo e contrato, e não mudar o estoque de lugar.
 
-## 4.6. Payback nos dois recortes
+## A.6. Payback nos dois recortes
 
-**Tabela 4.13 – Payback em seis grupos, pelo método da seção 1.2**
+**Tabela A.13 – Payback em seis grupos, pelo método da seção 1.3**
 
 | Alternativa | Operacional, sem capital liberado (meses; descontado entre parênteses): fav. / esp. / desf. | Com capital liberado (mês em que o acumulado fica positivo; acumulado ao fim do horizonte, R$ mi): fav. / esp. / desf. | Incremental frente à A0+ (mês; diferença ao fim do horizonte, R$ mi): fav. / esp. / desf. |
 | --- | --- | --- | --- |
@@ -252,15 +256,15 @@ O que não muda é a posição relativa. Mesmo no recorte mais favorável ao CD,
 | A3 Otimizado + híbrido completo | 5 (6) / não se paga / não se paga | Mês 1, +18,26 / mês 2, +1,79 / não se paga, −9,97 | Mês 2, +12,73 / não se paga, −1,73 / não se paga, −11,97 |
 | A4 Otimizado + núcleo no Polo Norte | 29 (34) / não se paga / não se paga | Mês 1, +5,59 / mês 1, +3,48 / mês 2, +0,95 | Mês 5, +0,06 / empata no mês 8 e volta a perder no 45, −0,04 / não se paga, −1,05 |
 
-*Horizonte de 10 anos no favorável e 5 anos no esperado e no desfavorável. Sem o ganho em compras, o A1, o A2 e o A3 chegam a empatar com a A0+ no favorável, mas voltam a ficar abaixo dela e terminam o horizonte negativos. Em quatro grupos, os valores equivalentes estão nas Tabelas 1.5 a 1.7.*
+*Horizonte de 10 anos no favorável e 5 anos no esperado e no desfavorável. Sem o ganho em compras, o A1, o A2 e o A3 chegam a empatar com a A0+ no favorável, mas voltam a ficar abaixo dela e terminam o horizonte negativos. Em quatro grupos, os valores equivalentes estão nas Tabelas 1.11 a 1.13.*
 
 **Leitura dos resultados.** Em seis grupos, a otimização se paga até sem contar o capital liberado (39 meses no esperado), porque há mais estoque parado para liberar e mais perdas evitadas por ano; em quatro grupos, essa leitura passa dos 5 anos. Com o capital liberado, o investimento da otimização volta no primeiro mês nos dois recortes. As estruturas novas seguem o mesmo padrão: só se pagam frente à otimização no cenário favorável, e o retorno aparente do híbrido e da combinação completa no esperado vem do capital que a otimização já libera. O núcleo no Polo Norte chega a empatar com a otimização em seis grupos, mas não sustenta a vantagem até o fim do horizonte sem o valor das paradas evitadas.
 
-## 4.7. Tratamento dos dois grupos adicionais
+## A.7. Tratamento dos dois grupos adicionais
 
 Se transmissão e mangueiras e desgaste agrícola voltarem ao escopo, a recomendação por grupo da seção 2.3 (Tabela 2.14) precisa de duas linhas a mais. Elas seguem a mesma lógica: o que é esporádico e está no lugar errado vai para o ponto central; o que é de uso contínuo fica na usina, com parâmetros e contratos melhores.
 
-**Tabela 4.14 – Modelo recomendado para os dois grupos adicionais**
+**Tabela A.14 – Modelo recomendado para os dois grupos adicionais**
 
 | Grupo | Modelo recomendado | Por quê | Usinas BRM | Usinas de CNPJ próprio |
 | --- | --- | --- | --- | --- |
@@ -271,7 +275,7 @@ Dois cuidados acompanham essa extensão. O primeiro é o **porte do ponto centra
 
 A **região** não muda. Com seis grupos, as usinas BRM respondem por 41% do consumo, contra 43% em quatro grupos, e a escolha de Mineiros para o núcleo depende sobretudo de o piloto já operar ali e das distâncias entre as usinas BRM, que são as mesmas nos dois recortes.
 
-## 4.8. O que muda e o que não muda
+## A.8. O que muda e o que não muda
 
 **O que muda com seis grupos:**
 
@@ -291,9 +295,9 @@ A **região** não muda. Com seis grupos, as usinas BRM respondem por 41% do con
 - **As usinas de CNPJ próprio continuam precisando de soluções que não troquem a propriedade do material**, e concentram mais da metade do risco que sobra.
 - **Os pneus críticos de alto valor continuam fora do híbrido e do núcleo** e precisam ser incluídos explicitamente.
 
-## 4.9. Veredito nos dois recortes
+## A.9. Veredito nos dois recortes
 
-**Tabela 4.15 – Veredito por alternativa**
+**Tabela A.15 – Veredito por alternativa**
 
 | Alternativa | Quatro grupos (escopo oficial) | Seis grupos (escopo original) | A recomendação muda? |
 | --- | --- | --- | --- |
@@ -309,9 +313,9 @@ A **região** não muda. Com seis grupos, as usinas BRM respondem por 41% do con
 
 ---
 
-## Fontes
+## A.10. Fontes
 
-**Documentos do projeto:** AGROTECH INTELI. Comparação final das alternativas e atendimento às unidades; Economia, capital liberado e payback; Análise de cenários e recomendação final; Necessidades de materiais MRO; Mapeamento dos fornecedores prioritários; Organização dos dados e alternativas do estudo; Comparação dos modelos de abastecimento; Comparação de regiões para o CD; Estimativa do investimento e dos custos de funcionamento; Estimativa de benefícios e impactos. São Paulo, nov.–dez. 2026.
+**Documentos do projeto:** AGROTECH INTELI. Análise final de viabilidade (comparação final, economia, payback e atendimento às unidades); Análise de cenários e recomendação final; Necessidades de materiais MRO; Mapeamento dos fornecedores prioritários; Organização dos dados e alternativas do estudo; Comparação dos modelos de abastecimento; Comparação de regiões para o CD; Estimativa do investimento e dos custos de funcionamento; Estimativa de benefícios e impactos. São Paulo, nov.–dez. 2026.
 
 ATVOS. **Base de planejamento de materiais**: abas Base_Consumo e Base_Estoque_Atual. [*S. l.*]: Atvos, 2026. Documento interno, recebido em 9 nov. 2026.
 
