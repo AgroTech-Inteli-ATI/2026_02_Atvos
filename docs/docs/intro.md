@@ -23,7 +23,7 @@ Este projeto integra o **Programa de Trainees do AgroTech Inteli**, em parceria 
 
 Comparar a situação atual, um **CD centralizado** e um **modelo híbrido**, com parte dos estoques no CD e parte nas unidades. O estudo considera custos, investimento, fornecedores, logística, regiões candidatas e disponibilidade de materiais essenciais para apoiar a decisão da Atvos.
 
-O recorte contempla **pneus, filtros, lubrificantes, rolamentos, mangueiras e peças de desgaste agrícola**. As unidades participantes serão definidas com a Atvos. As conclusões se limitam às categorias e aos dados analisados.
+O recorte oficial consolidado na Sprint 3 contempla **quatro grupos** (**pneus, filtros, lubrificantes e rolamentos**) nas **oito unidades** analisadas da Atvos (UMV, UAE, UAT, UCR, URC, USL, UEL e UCP). O recorte original de **seis grupos** (incluindo mangueiras/transmissão e peças de desgaste agrícola) permanece documentado no [Anexo 4](./003_Viabilidade_Recomendacao_Final/Anexo_Seis_Grupos.md) para verificação de sensibilidade. As conclusões se limitam às categorias e aos dados analisados.
 
 ## Entregas e cronograma
 
@@ -39,9 +39,9 @@ O recorte contempla **pneus, filtros, lubrificantes, rolamentos, mangueiras e pe
 
 ## MVP: planilha de viabilidade e apoio à decisão
 
-A entrega principal é uma planilha editável com dados de consumo desde 2024, estoques, unidades, fornecedores e alternativas de abastecimento. Ela deverá comparar investimentos, custos e benefícios, permitir ajustar premissas e testar cenários e apresentar fontes, estimativas e recomendações.
+A entrega principal é uma planilha editável ([Sprint 3 — Planilha e painel de viabilidade](./003_Viabilidade_Recomendacao_Final/Planilha_Apoio_Decisao.mdx)) baseada nos dados de consumo, estoques, unidades, fornecedores e alternativas de abastecimento da Atvos. Ela compara investimentos, custos e benefícios, permite ajustar premissas e testar cenários, e apresenta fontes, estimativas e recomendações.
 
-O prazo de retorno do investimento será estimado quando houver dados suficientes e economia líquida positiva. Gráficos, mapa ou dashboard podem complementar a análise.
+O prazo de retorno do investimento (payback) é estimado de forma indicativa nas leituras operacional, com capital liberado e incremental frente à otimização sem CD, acompanhado por um painel interativo com gráficos e mapa oficial da rede.
 
 ## Equipe
 

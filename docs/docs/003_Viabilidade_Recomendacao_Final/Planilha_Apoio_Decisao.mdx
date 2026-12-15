@@ -28,17 +28,17 @@ O painel é uma cópia dos dados do estudo. Alterar o Excel não modifica automa
 
 - **Saldo econômico:** inclui o custo de oportunidade do estoque liberado. O custo anual equivalente (CAE) incorpora o investimento na comparação anual.
 - **Caixa operacional:** inclui compras, frete, custos e perdas evitadas. Exclui o custo de oportunidade e o capital liberado uma única vez.
-- **Payback operacional:** primeiro mês de caixa acumulado não negativo, dentro de 60 meses. Usa perdas evitadas crescentes conforme o estoque é liberado linearmente nos 12 primeiros meses. O descontado usa taxa anual equivalente mensal.
+- **Payback operacional:** primeiro mês de caixa acumulado não negativo. Na planilha (`.xlsx`), o horizonte é fixado em 60 meses para comparação uniforme; nos relatórios finais e no painel interativo, o cenário favorável/otimista também avalia horizonte de 10 anos (120 meses). Usa perdas evitadas crescentes conforme o estoque é liberado linearmente nos 12 primeiros meses. O descontado usa taxa anual equivalente mensal.
 - **Com capital liberado:** adiciona a liberação uma vez durante a transição. Um primeiro cruzamento positivo pode voltar a ficar negativo; leia o saldo no final do horizonte.
 - **Incremental frente à A0+:** compara o fluxo total de cada alternativa com o da otimização sem CD. Evita atribuir ao CD o benefício que já seria obtido pela otimização.
 
 ## Escopos e limitações
 
-Financeiro e risco de falta usam o mesmo recorte de **quatro grupos** (pneus, filtros, lubrificantes e rolamentos) das seções 1 e 2: estoque de R$ 19,79 milhões, consumo de R$ 58,37 milhões por ano e 4.262 combinações de unidade e material, com 569 de risco alto na situação atual. As entradas por alternativa e cenário reproduzem a [Tabela 2.4](./Cenarios_Recomendacao.md), que por sua vez reproduz a [Tabela 1.12](./Comparacao_Final_Atendimento.md) no cenário esperado.
+Na planilha (`.xlsx`), financeiro e risco de falta usam o recorte oficial de **quatro grupos** (pneus, filtros, lubrificantes e rolamentos) das seções 1 e 2: estoque de R$ 19,79 milhões, consumo de R$ 58,37 milhões por ano e 4.262 combinações de unidade e material, com 569 de risco alto na situação atual. As entradas por alternativa e cenário reproduzem a [Tabela 2.4](./Cenarios_Recomendacao.md), que por sua vez reproduz a [Tabela 1.12](./Comparacao_Final_Atendimento.md) no cenário esperado. No painel interativo, também é possível alternar para o recorte ampliado de **seis grupos** e comparar ambos lado a lado, conforme o [Anexo 4](./Anexo_Seis_Grupos.md).
 
 As parcelas estão em R$ mil com uma casa decimal, como na planilha da comparação final. Por isso, alguns totais podem diferir em até R$ 0,01 milhão das tabelas publicadas, que estão arredondadas. Na A4, por exemplo, capital de R$ 3,19 milhões, perdas de 4%, equipe de R$ 44 mil e frete de R$ 100 mil produzem **−R$ 16 mil/ano de caixa**, o mesmo valor da página de economia, capital liberado e payback.
 
-O ranking de regiões fica suspenso até confirmar custos comparáveis, parecer fiscal e SLA. As distâncias do mapa são referências do estudo. Disponibilidade real, pedidos em aberto, criticidade VED, fretes contratados e giro de transição continuam pendentes.
+O ranking de regiões segue suspenso na planilha (e exibido apenas em caráter indicativo na Tabela 2.15 e no painel) até confirmar custos comparáveis, parecer fiscal e SLA. As distâncias do mapa são referências do estudo. Disponibilidade real, pedidos em aberto, criticidade VED, fretes contratados e giro de transição continuam pendentes.
 
 ## Fontes utilizadas
 

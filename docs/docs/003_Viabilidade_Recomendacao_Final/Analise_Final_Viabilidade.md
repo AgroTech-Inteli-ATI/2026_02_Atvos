@@ -1,6 +1,6 @@
 ---
 sidebar_position: 2
-sidebar_label: 1. Economia, capital liberado e payback
+sidebar_label: 1.1–1.2 Economia, capital e payback
 slug: /sprint-3/analise-final-viabilidade
 description: "Estimativa da economia ou do custo adicional de cada alternativa frente à situação atual, separando o capital liberado pela redução dos estoques da economia recorrente, e estimativa do prazo para recuperar o investimento (payback) quando há dados suficientes e economia líquida positiva."
 ---

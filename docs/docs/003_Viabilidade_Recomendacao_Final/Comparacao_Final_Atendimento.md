@@ -1,6 +1,6 @@
 ---
 sidebar_position: 2.5
-sidebar_label: 1. Comparação final e atendimento
+sidebar_label: 1.3–1.4 Comparação final e atendimento
 slug: /sprint-3/comparacao-final-atendimento
 description: "Comparação final da situação atual, da situação otimizada, do CD centralizado, do modelo híbrido e das combinações da otimização com o híbrido, com investimento, custos e benefícios, e verificação de como cada alternativa atende às oito unidades e aos materiais essenciais, no recorte de quatro grupos."
 ---

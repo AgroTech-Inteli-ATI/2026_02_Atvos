@@ -432,7 +432,7 @@ Separamos as pendências em três tipos:
 
 | Estudo | Pergunta que responde | Depende de | Área da Atvos | Etapa |
 | --- | --- | --- | --- | --- |
-| **Parecer fiscal formal** | Quais movimentações entre CNPJs geram imposto; se estoque do fornecedor ou em outra UF resolve; se vale a redistribuição pontual fora da BRM (cerca de R$ 0,25 mi de imposto para aproveitar cerca de R$ 1,2 mi de estoque parado); e como a CBS (2027) e o IBS (2029) mudam essas regras | Grupos de CNPJ confirmados | Fiscal | Etapa 1, para a redistribuição pontual; etapa 3 |
+| **Parecer fiscal formal** | Quais movimentações entre CNPJs geram imposto; se estoque do fornecedor ou em outra UF resolve; se vale a redistribuição pontual fora da BRM (cerca de R$ 0,27 mi de imposto para aproveitar cerca de R$ 1,3 mi de estoque parado); e como a CBS (2027) e o IBS (2029) mudam essas regras | Grupos de CNPJ confirmados | Fiscal | Etapa 1, para a redistribuição pontual; etapa 3 |
 | **Classificação VED dos itens** | Quais itens param equipamento crítico e não têm substituto e, por isso, precisam de reserva em cada usina. Substitui a criticidade aproximada pela frequência de uso. | Lista oficial de códigos | Manutenção e PCM | Etapa 1, antes de vender ou transferir qualquer item |
 | **Crescimento do consumo de pneus** | Se o aumento de 43% em uma safra, com o pico atípico em Santa Luzia, é tendência ou evento pontual | Histórico de consumo por usina | Planejamento de Materiais e Manutenção | Etapa 1, antes de revisar os máximos de pneus |
 | **Nova simulação do risco de falta** | Quanto risco sobra em cada alternativa quando entram os pedidos em aberto (já disponíveis na base de 17/11 para 448 combinações), a classificação VED e mais de uma posição de estoque | Classificação VED, lista oficial e posições mensais de estoque | Planejamento de Materiais | Etapa 2 |
@@ -488,7 +488,7 @@ Como cada indicador é calculado:
 
 | Indicador | Situação atual | Meta da etapa 1 (A0+) | Meta da etapa 2 (A4) | Frequência e área da Atvos |
 | --- | --- | --- | --- | --- |
-| **Custo total do abastecimento** | Conhecida só a parte do estoque: R$ 19,79 mi × 17,5% ≈ R$ 3,46 mi por ano. As demais parcelas dependem dos dados da Tabela 2.18. | Redução de R$ 0,41 mi por ano (de R$ 0,16 mi a R$ 0,66 mi entre os cenários; cerca de R$ 0,21 mi com transferências só entre as usinas BRM) | Redução de R$ 0,36 mi por ano, mais o custo das paradas evitadas | Trimestral; Controladoria |
+| **Custo total do abastecimento** | Conhecida só a parte do estoque: R$ 19,79 mi × 17,5% ≈ R$ 3,46 mi por ano. As demais parcelas dependem dos dados da Tabela 2.18. | Redução de R$ 0,41 mi por ano (de R$ 0,16 mi a R$ 0,66 mi entre os cenários; cerca de R$ 0,19 mi com transferências só entre as usinas BRM) | Redução de R$ 0,36 mi por ano, mais o custo das paradas evitadas | Trimestral; Controladoria |
 | **Disponibilidade dos materiais essenciais** | 60% (401 de 663 combinações) | 64% (241 combinações com risco alto) | 65% (234 combinações com risco alto) | Mensal; Planejamento de Materiais e Manutenção e PCM |
 | **Prazo de atendimento** | Cerca de 25 dias, à espera do fornecedor | De 2 a 5 dias nos itens que puderem ser transferidos de outra usina | Até 5 dias nos itens do núcleo, nas usinas BRM | Mensal; almoxarifados e Logística |
 | **Giro de estoque** | 3,3 vezes por ano (cobertura de 3,6 meses); rolamentos, 1,2 vez | 3,9 vezes por ano | 3,9 vezes por ano | Mensal; Planejamento de Materiais |

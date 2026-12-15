@@ -44,7 +44,7 @@ A pergunta da revisão faz sentido porque os dois grupos retirados não são neu
 | Estoque atual (R$ mi) | 19,79 | 23,96 | +4,17 |
 | Consumo da safra 25/26 (R$ mi) | 58,37 | 72,35 | +13,98 |
 | Participação das usinas de CNPJ próprio no consumo | 60,6% | 60,5% | Praticamente igual |
-| Teto do potencial sem CD (R$ mi) | 4,32 | 4,94 | +0,62 |
+| Teto do potencial sem CD (R$ mi) | 4,32 | 4,93 | +0,61 |
 | Combinações com risco alto de falta hoje | 569 | 712 | +143 |
 
 **Tabela 4.2 – Perfil dos dois grupos que entram no recorte de seis grupos**
