@@ -11,13 +11,13 @@ description: "Sprint 3 do case Atvos: conclusão da viabilidade e recomendação
 
 Consolidar a viabilidade das alternativas e apresentar uma recomendação apoiada nos dados disponíveis, explicitando condições, riscos e próximos passos.
 
-## Entregas previstas
+## Entregas da Sprint 3
 
-- Comparação final da situação atual, CD centralizado e modelo híbrido: investimento, custos, benefícios e atendimento às unidades.
-- Estimativa da economia ou custo adicional, separando o capital liberado pela redução de estoques.
-- Estimativa de payback quando houver dados suficientes e economia líquida positiva.
-- Cenários favorável, esperado e desfavorável, variando volume, frete, instalação e redução dos estoques.
-- Recomendação do modelo e da região quando os resultados permitirem, com riscos, informações pendentes e próximos passos.
-- Relatório e apresentação final, com diagnóstico, resultados, fontes e suposições.
-- Planilha editável de viabilidade e apoio à decisão, com valores ajustáveis, cálculos, gráficos e instruções básicas de uso e atualização.
+- [1.1–1.2. Economia, capital liberado e payback](./Analise_Final_Viabilidade.md): separação entre capital liberado (efeito único), caixa operacional recorrente, saldo econômico e payback nas leituras operacional, com capital e incremental frente à A0+.
+- [1.3–1.4. Comparação final das alternativas e atendimento às unidades](./Comparacao_Final_Atendimento.md): investimento, custos, benefícios, atendimento às oito unidades, risco de falta por grupo e materiais essenciais no recorte oficial de quatro grupos.
+- [2. Análise de cenários e recomendação final](./Cenarios_Recomendacao.md): cenários favorável, esperado e desfavorável, sensibilidade, exposição tributária, recomendação de modelo e região, riscos, lacunas de informação, próximos passos e indicadores.
+- [3. Planilha e painel de viabilidade](./Planilha_Apoio_Decisao.mdx): planilha editável de apoio à decisão (`.xlsx`) com instruções de uso/atualização e acesso ao painel executivo interativo.
+- [4. Anexo — A decisão com seis grupos](./Anexo_Seis_Grupos.md): comparação lado a lado entre o recorte oficial (quatro grupos) e o escopo original (seis grupos), confirmando a manutenção do veredito.
+
+*A síntese executiva e a apresentação final consolidam os diagnósticos, resultados, fontes e limitações documentados nas páginas acima.*
 
