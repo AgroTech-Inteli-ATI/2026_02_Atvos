@@ -1,44 +1,32 @@
-# Planilha e painel de viabilidade MRO
+# Painel e Planilha de Viabilidade MRO — Atvos
 
-Trabalho inicial de Ana Silvestre, integrado à `main` no PR #7 (05/12/2026). Consolidação de 09/12/2026: alternativas e dados das análises finais da equipe, com correção do cálculo de retorno.
+Painel executivo interativo desenvolvido pela **AgroTech Inteli** em apoio à análise de viabilidade do Centro de Distribuição de materiais MRO da **Atvos** (8 unidades operacionais).
 
 ## Abrir e gerar o site
 
-Abra `src/index.html` no navegador. A planilha editável está em `src/assets/Planilha_Viabilidade_CD_MRO_Atvos.xlsx` e no botão de download.
+Abra `src/index.html` via servidor HTTP local (ou diretamente no navegador; todos os gráficos e o mapa oficial IBGE funcionam 100% offline). A planilha editável está em `src/assets/Planilha_Viabilidade_CD_MRO_Atvos.xlsx` e no botão de download da barra lateral.
 
 ```sh
+node --test tests/viabilidade.test.cjs
 cd docs
 npm ci
 npm run build
 ```
 
-O `prebuild` copia `src` para `docs/static/painel`. O painel integra o artefato do Docusaurus em `/2026_02_Atvos/painel/`. A página “Planilha e painel de viabilidade” da Sprint 3 contém os links. O diretório copiado é gerado e não deve ser editado.
+O `prebuild` (`scripts/prepare-dashboard.cjs`) copia recursivamente `src/index.html`, `src/js/`, `src/css/` e `src/assets/` para `docs/static/painel`. O diretório gerado em `docs/static/painel` não deve ser editado manualmente.
+
+## Estrutura do painel
+
+- **Recortes comparáveis:** alternância direta entre **4 Grupos (oficial)** (pneus, filtros, lubrificantes e rolamentos — 2.475 itens, R$ 19,79 mi de estoque, R$ 58,37 mi de consumo) e **6 Grupos (ampliado)** (inclui transmissão/mangueiras e desgaste agrícola — 3.201 itens, R$ 23,96 mi de estoque, R$ 72,35 mi de consumo), além da aba dedicada **4 vs 6 Grupos**.
+- **Cenários:** **Conservador** (5 anos), **Esperado** (5 anos) e **Otimista** (10 anos), com simulador interativo de frete, estoque, compras, empilhamento tributário, CAPEX e teste de transferências restritas à BRM.
+- **Visualizações offline (`src/js/vendor/`):** gráficos interativos em **Chart.js v4.4.7** (`chart.umd.min.js`) e mapa cartográfico oficial das UFs do **IBGE** (`br-states-ibge.js`).
 
 ## Atualizar dados
 
-- No Excel, selecione o cenário em `2_Viabilidade_Payback!B3`. Atualize as entradas em `1_Premissas_Fontes`, linhas 41–76, e a fonte/data na coluna I. Valores monetários em R$ mil. Taxas de perdas: C39:E39. Taxas de oportunidade: G39:I39.
-- Tributos e giro estão excluídos por hipótese, com zero explícito nas linhas 16 e 23 das colunas das alternativas. Substitua pelos valores validados, registrando a evidência. Não interpretar como neutralidade fiscal aprovada.
-- No painel, atualize `ALTERNATIVES_BASE[*].scenarios` em `src/js/data.js`: capital, compras, alívio de frete, equipe/espaço, distribuição e investimento já com contingência. `taxImpactK` representa a exposição anual do teste fiscal, multiplicada pelo controle do simulador. `workingCapitalK` é o desembolso adicional na partida.
-- Excel e painel são cópias independentes. Atualizar um não importa dados no outro. Confira os dois após cada revisão.
+- **Planilha (.xlsx):** escolha o cenário em `2_Viabilidade_Payback!B3`, atualize as entradas por alternativa/cenário em `1_Premissas_Fontes` (linhas `41–76`, em R$ mil) e as taxas de perdas (`C39:E39`) e oportunidade (`G39:I39`). Tributos e giro ficam zerados por hipótese no caso-base.
+- **Painel (`src/js/data.js`):** atualize os blocos `SCOPES['4g']` e `SCOPES['6g']` (alternativas por cenário, riscos por unidade/grupo, materiais essenciais, sensibilidades oficiais e pontos de equilíbrio) e rode `node --test tests/viabilidade.test.cjs`.
+- Excel e painel são cópias independentes; após revisões, confira ambos.
 
-## Fontes e escopos
+## Fontes e conciliação
 
-As parcelas financeiras vêm da Tabela 2.4 de `Cenarios_Recomendacao.md`. O financeiro usa quatro grupos (estoque R$ 19,79 mi e consumo R$ 58,37 mi/ano), como a Tabela 1.12 de `Comparacao_Final_Atendimento.md`. Risco e consumo por unidade vêm das Tabelas 1.16–1.18 da mesma página: 569 combinações com risco alto hoje; 499 na otimização; 290 no centralizado; 398 no híbrido e completo; 477 no núcleo Norte.
-
-Custos, investimento, perdas e redução de estoque continuam sendo estimativas. Não há cotações finais nem aprovação fiscal. O ranking de regiões está suspenso. Custos e notas históricos no Excel estão identificados como não validados. O mapa usa coordenadas aproximadas e rotas de referência do piloto.
-
-As tabelas publicadas já têm arredondamento. O modelo usa as parcelas com uma casa decimal em R$ mil, como a planilha da comparação final; por isso, alguns totais podem diferir em até R$ 0,01 mi das tabelas. Na A4, por exemplo, R$ 3,19 mi × 4% − R$ 44 mil de equipe − R$ 100 mil de frete = −R$ 16 mil/ano de caixa, o mesmo valor da página de economia e payback.
-
-## Cálculos e verificação
-
-O saldo econômico inclui oportunidade; o caixa operacional a exclui. O capital liberado não entra na economia anual. O fluxo assume liberação linear em 12 meses, perdas evitadas proporcionais ao estoque já liberado e custos/compras desde o mês 1. Payback é o primeiro cruzamento do acumulado em 60 meses. O Excel apresenta o mês inteiro; o painel conserva a fração e arredonda a apresentação para cima. A curva anual descontada é amostrada do fluxo mensal. Não há valor residual ou recuperação de giro no fim do horizonte.
-
-No Excel, `6_Fluxo_Mensal` mostra caixa operacional, descontado, com capital e incremental frente à A0+. Um primeiro mês positivo com capital pode ser seguido de déficit. Confira a curva e o saldo final. O horizonte é fixo em cinco anos em todos os cenários para comparação uniforme; o relatório original também apresenta uma leitura favorável de dez anos.
-
-```sh
-node --test tests/viabilidade.test.cjs
-cd docs
-npm run build
-```
-
-Os testes conferem caixa e payback contra cálculo independente, propagação de frete/taxa, cenários e fechamento dos riscos. A decisão final depende de cotações, frete contratado, cronograma, giro, VED e validação fiscal.
+Os valores de **4 Grupos** conciliam com `Analise_Final_Viabilidade.md` (Tabelas 1.1–1.9), `Comparacao_Final_Atendimento.md` (Tabelas 1.10–1.20) e `Cenarios_Recomendacao.md` (Tabelas 2.1–2.24). Os valores de **6 Grupos** conciliam com `Anexo_Seis_Grupos.md` (Tabelas 4.1–4.15). Diferenças de até R$ 0,01 mi entre somas de parcelas e totais publicados decorrem de arredondamento.
